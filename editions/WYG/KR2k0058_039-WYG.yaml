@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2k0058/WYG/v1/juan/39
+seq: 39
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 水經注
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-10 23:33:56.854526'
+  source:
+    repository: kanripo
+    path: KR2k0058/KR2k0058_039.txt
+hash: sha256:38f56d7aa3fd6405bcb3e6a6c4d79d70cc869bcca46eefb6a697860c3a39e449
