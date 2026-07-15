@@ -55,6 +55,7 @@ markers:
   - {type: 'tls:seg', offset: 39, content: '', id: KR2k0058_CHANT_019-2a.5}
   - {type: punctuation, offset: 43, content: ，, id: KR2k0058_CHANT_019-bkkpn5}
   - {type: 'tls:seg', offset: 43, content: '', id: KR2k0058_CHANT_019-2a.6}
+  - {type: substitution, offset: 43, original: 逕, replacement: 徑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16737}}
   - {type: variant, offset: 47, length: 4, content: 東諸葛亮, SBCK: 本及近刻竝訛作經考黃紊今改正得}
   - {type: variant, offset: 47, length: 4, content: 東諸葛亮, krp: 本及近刻竝訛作經考黃紊今改正得}
   - {type: punctuation, offset: 48, content: ，, id: KR2k0058_CHANT_019-bkkpn6}
@@ -101,6 +102,7 @@ markers:
   - {type: 'tls:seg', offset: 140, content: '', id: KR2k0058_CHANT_019-2a.21}
   - {type: punctuation, offset: 145, content: 。, id: KR2k0058_CHANT_019-bkkpn27}
   - {type: 'tls:seg', offset: 145, content: '', id: KR2k0058_CHANT_019-2a.22}
+  - {type: substitution, offset: 149, original: 逕, replacement: 徑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16737}}
   - {type: punctuation, offset: 153, content: ，, id: KR2k0058_CHANT_019-bkkpn28}
   - {type: 'tls:seg', offset: 153, content: '', id: KR2k0058_CHANT_019-2a.23}
   - {type: punctuation, offset: 156, content: 《, id: KR2k0058_CHANT_019-bkkpn29}
@@ -115,6 +117,7 @@ markers:
   - {type: 'tls:seg', offset: 177, content: '', id: KR2k0058_CHANT_019-2a.27}
   - {type: punctuation, offset: 181, content: 。, id: KR2k0058_CHANT_019-bkkpn35}
   - {type: 'tls:seg', offset: 181, content: '', id: KR2k0058_CHANT_019-2a.28}
+  - {type: substitution, offset: 184, original: 逕, replacement: 徑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16737}}
   - {type: punctuation, offset: 191, content: ，, id: KR2k0058_CHANT_019-bkkpn36}
   - {type: 'tls:seg', offset: 191, content: '', id: KR2k0058_CHANT_019-2a.29}
   - {type: punctuation, offset: 197, content: 。, id: KR2k0058_CHANT_019-bkkpn37}
@@ -269,6 +272,7 @@ markers:
   - {type: variant, offset: 478, length: 10, content: 注十三里入渭渭水又東, krp: ''}
   - {type: punctuation, offset: 484, content: 。, id: KR2k0058_CHANT_019-bkkpn97}
   - {type: 'tls:seg', offset: 484, content: '', id: KR2k0058_CHANT_019-2a.86}
+  - {type: substitution, offset: 488, original: 逕, replacement: 徑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16737}}
   - {type: variant, offset: 489, length: 32, content: 斄縣故城南舊邰城也后稷之封邑矣詩所謂即有邰家室也城東北有姜嫄祠城, SBCK: 大陵}
   - {type: variant, offset: 489, length: 32, content: 斄縣故城南舊邰城也后稷之封邑矣詩所謂即有邰家室也城東北有姜嫄祠城, WYG: 大陵}
   - {type: variant, offset: 489, length: 32, content: 斄縣故城南舊邰城也后稷之封邑矣詩所謂即有邰家室也城東北有姜嫄祠城, krp: 大陵}
@@ -282,6 +286,7 @@ markers:
   - {type: punctuation, offset: 505, content: 》, id: KR2k0058_CHANT_019-bkkpn102}
   - {type: punctuation, offset: 513, content: 。, id: KR2k0058_CHANT_019-bkkpn103}
   - {type: 'tls:seg', offset: 513, content: '', id: KR2k0058_CHANT_019-2a.90}
+  - {type: substitution, offset: 517, original: 姜, replacement: 薑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16998}}
   - {type: punctuation, offset: 520, content: ，, id: KR2k0058_CHANT_019-bkkpn104}
   - {type: 'tls:seg', offset: 520, content: '', id: KR2k0058_CHANT_019-2a.91}
   - {type: variant, offset: 522, length: 152, content: 南百步有稷祠郿之斄亭也王少林之為郿縣也路逕此亭亭長曰亭凶殺人少林曰仁勝凶邪何鬼敢忤遂宿夜中聞女子稱冤之聲少林曰可前來理女子曰無衣不敢進少林投衣與之女子前訴曰妾夫為涪令之官過宿此亭為亭長所殺少林曰當為理寢冤勿復害良善也因解衣於地忽然不見明告亭長遂服其事亭遂清安渭水又東逕雍縣南雍水注之水出雍山東南流歷中牢溪, SBCK: ''}
@@ -293,6 +298,7 @@ markers:
   - {type: 'tls:seg', offset: 533, content: '', id: KR2k0058_CHANT_019-2a.93}
   - {type: punctuation, offset: 541, content: ，, id: KR2k0058_CHANT_019-bkkpn107}
   - {type: 'tls:seg', offset: 541, content: '', id: KR2k0058_CHANT_019-2a.94}
+  - {type: substitution, offset: 542, original: 逕, replacement: 徑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16737}}
   - {type: punctuation, offset: 545, content: 。, id: KR2k0058_CHANT_019-bkkpn108}
   - {type: 'tls:seg', offset: 545, content: '', id: KR2k0058_CHANT_019-2a.95}
   - {type: punctuation, offset: 548, content: ：, id: KR2k0058_CHANT_019-bkkpn109}
@@ -345,6 +351,7 @@ markers:
   - {type: 'tls:seg', offset: 647, content: '', id: KR2k0058_CHANT_019-2a.119}
   - {type: punctuation, offset: 651, content: 。, id: KR2k0058_CHANT_019-bkkpn133}
   - {type: 'tls:seg', offset: 651, content: '', id: KR2k0058_CHANT_019-2a.120}
+  - {type: substitution, offset: 655, original: 逕, replacement: 徑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16737}}
   - {type: punctuation, offset: 659, content: ，, id: KR2k0058_CHANT_019-bkkpn134}
   - {type: 'tls:seg', offset: 659, content: '', id: KR2k0058_CHANT_019-2a.121}
   - {type: punctuation, offset: 663, content: ，, id: KR2k0058_CHANT_019-bkkpn135}
@@ -360,6 +367,7 @@ markers:
   - {type: 'tls:seg', offset: 680, content: '', id: KR2k0058_CHANT_019-2a.125}
   - {type: punctuation, offset: 685, content: 。, id: KR2k0058_CHANT_019-bkkpn139}
   - {type: 'tls:seg', offset: 685, content: '', id: KR2k0058_CHANT_019-2a.126}
+  - {type: substitution, offset: 687, original: 逕, replacement: 徑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16737}}
   - {type: punctuation, offset: 691, content: ，, id: KR2k0058_CHANT_019-bkkpn140}
   - {type: 'tls:seg', offset: 691, content: '', id: KR2k0058_CHANT_019-2a.127}
   - {type: punctuation, offset: 694, content: 。, id: KR2k0058_CHANT_019-bkkpn141}
@@ -411,6 +419,7 @@ markers:
   - {type: punctuation, offset: 774, content: 、, id: KR2k0058_CHANT_019-bkkpn161}
   - {type: punctuation, offset: 776, content: 、, id: KR2k0058_CHANT_019-bkkpn162}
   - {type: punctuation, offset: 778, content: 、, id: KR2k0058_CHANT_019-bkkpn163}
+  - {type: substitution, offset: 778, original: 鍼, replacement: 針, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16524}}
   - {type: punctuation, offset: 780, content: ，, id: KR2k0058_CHANT_019-bkkpn164}
   - {type: 'tls:seg', offset: 780, content: '', id: KR2k0058_CHANT_019-2a.142}
   - {type: variant, offset: 785, length: 2, content: 中秦, SBCK: 言}
@@ -439,6 +448,7 @@ markers:
   - {type: punctuation, offset: 807, content: 、, id: KR2k0058_CHANT_019-bkkpn174}
   - {type: punctuation, offset: 809, content: ，, id: KR2k0058_CHANT_019-bkkpn175}
   - {type: 'tls:seg', offset: 809, content: '', id: KR2k0058_CHANT_019-2a.148}
+  - {type: substitution, offset: 809, original: 竝, replacement: 並, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16390}}
   - {type: variant, offset: 814, length: 19, content: 後繼世之君矣子孫無由起宮於祖宗之墳陵矣, SBCK: 理}
   - {type: variant, offset: 814, length: 19, content: 後繼世之君矣子孫無由起宮於祖宗之墳陵矣, WYG: 理}
   - {type: page-break, offset: 814, content: '', id: KR2k0058_WYG_019-2a, image: WYG0573/WYG0573-0289c.png}
@@ -470,6 +480,7 @@ markers:
   - {type: variant, offset: 860, length: 31, content: 出左陽溪南流逕岐州城西魏置岐州刺史治左陽水又南流注于雍水雍水又, krp: 脱竹字案近刻}
   - {type: punctuation, offset: 864, content: ，, id: KR2k0058_CHANT_019-bkkpn184}
   - {type: 'tls:seg', offset: 864, content: '', id: KR2k0058_CHANT_019-2a.157}
+  - {type: substitution, offset: 866, original: 逕, replacement: 徑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16737}}
   - {type: punctuation, offset: 871, content: ，, id: KR2k0058_CHANT_019-bkkpn185}
   - {type: 'tls:seg', offset: 871, content: '', id: KR2k0058_CHANT_019-2a.158}
   - {type: punctuation, offset: 878, content: 。, id: KR2k0058_CHANT_019-bkkpn186}
@@ -489,6 +500,7 @@ markers:
   - {type: 'tls:seg', offset: 909, content: '', id: KR2k0058_CHANT_019-2a.164}
   - {type: punctuation, offset: 915, content: ，, id: KR2k0058_CHANT_019-bkkpn192}
   - {type: 'tls:seg', offset: 915, content: '', id: KR2k0058_CHANT_019-2a.165}
+  - {type: substitution, offset: 918, original: 逕, replacement: 徑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16737}}
   - {type: punctuation, offset: 923, content: ，, id: KR2k0058_CHANT_019-bkkpn193}
   - {type: 'tls:seg', offset: 923, content: '', id: KR2k0058_CHANT_019-2a.166}
   - {type: punctuation, offset: 928, content: 。, id: KR2k0058_CHANT_019-bkkpn194}
@@ -627,6 +639,7 @@ markers:
   - {type: punctuation, offset: 1278, content: 、, id: KR2k0058_CHANT_019-bkkpn264}
   - {type: punctuation, offset: 1284, content: 。, id: KR2k0058_CHANT_019-bkkpn265}
   - {type: 'tls:seg', offset: 1284, content: '', id: KR2k0058_CHANT_019-2a.227}
+  - {type: substitution, offset: 1288, original: 逕, replacement: 徑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16737}}
   - {type: punctuation, offset: 1292, content: ，, id: KR2k0058_CHANT_019-bkkpn266}
   - {type: 'tls:seg', offset: 1292, content: '', id: KR2k0058_CHANT_019-2a.228}
   - {type: punctuation, offset: 1298, content: ，, id: KR2k0058_CHANT_019-bkkpn267}
@@ -746,9 +759,11 @@ markers:
   - {type: 'tls:seg', offset: 1488, content: '', id: KR2k0058_CHANT_019-2a.266}
   - {type: punctuation, offset: 1495, content: ，, id: KR2k0058_CHANT_019-bkkpn314}
   - {type: 'tls:seg', offset: 1495, content: '', id: KR2k0058_CHANT_019-2a.267}
+  - {type: substitution, offset: 1495, original: 逕, replacement: 徑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16737}}
   - {type: variant, offset: 1496, length: 71, content: 岐山西又屈逕周城南城在岐山之陽而近西所謂居岐之陽也非直因山致名亦指水取稱矣又歷周原下北則中水鄉成周聚故曰有周也水北即岐山矣昔秦盜食穆公馬處也岐, WYG: 就}
   - {type: punctuation, offset: 1499, content: ，, id: KR2k0058_CHANT_019-bkkpn315}
   - {type: 'tls:seg', offset: 1499, content: '', id: KR2k0058_CHANT_019-2a.268}
+  - {type: substitution, offset: 1501, original: 逕, replacement: 徑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16737}}
   - {type: punctuation, offset: 1505, content: ，, id: KR2k0058_CHANT_019-bkkpn316}
   - {type: 'tls:seg', offset: 1505, content: '', id: KR2k0058_CHANT_019-2a.269}
   - {type: variant, offset: 1513, length: 54, content: 西所謂居岐之陽也非直因山致名亦指水取稱矣又歷周原下北則中水鄉成周聚故曰有周也水北即岐山矣昔秦盜食穆公馬處也岐, SBCK: 刻就}
@@ -776,6 +791,9 @@ markers:
   - {type: variant, offset: 1569, length: 81, content: 東逕姜氏城南為姜水按世本炎帝姜姓帝王世紀曰炎帝神農氏姜姓母女登遊華陽感神而生炎帝長于姜水是其地也東注雍水雍水又南逕美陽縣之中亭川合武水水發杜陽縣大嶺側東西三百步南, SBCK: ''}
   - {type: variant, offset: 1569, length: 81, content: 東逕姜氏城南為姜水按世本炎帝姜姓帝王世紀曰炎帝神農氏姜姓母女登遊華陽感神而生炎帝長于姜水是其地也東注雍水雍水又南逕美陽縣之中亭川合武水水發杜陽縣大嶺側東西三百步南, WYG: ''}
   - {type: variant, offset: 1569, length: 81, content: 東逕姜氏城南為姜水按世本炎帝姜姓帝王世紀曰炎帝神農氏姜姓母女登遊華陽感神而生炎帝長于姜水是其地也東注雍水雍水又南逕美陽縣之中亭川合武水水發杜陽縣大嶺側東西三百步南, krp: ''}
+  - {type: substitution, offset: 1570, original: 逕, replacement: 徑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16737}}
+  - {type: substitution, offset: 1571, original: 姜, replacement: 薑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16998}}
+  - {type: substitution, offset: 1576, original: 姜, replacement: 薑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16998}}
   - {type: punctuation, offset: 1578, content: ，, id: KR2k0058_CHANT_019-bkkpn327}
   - {type: 'tls:seg', offset: 1578, content: '', id: KR2k0058_CHANT_019-2a.280}
   - {type: punctuation, offset: 1579, content: 《, id: KR2k0058_CHANT_019-bkkpn328}
@@ -784,6 +802,7 @@ markers:
   - {type: 'tls:seg', offset: 1581, content: '', id: KR2k0058_CHANT_019-2a.281}
   - {type: punctuation, offset: 1583, content: ，, id: KR2k0058_CHANT_019-bkkpn331}
   - {type: 'tls:seg', offset: 1583, content: '', id: KR2k0058_CHANT_019-2a.282}
+  - {type: substitution, offset: 1583, original: 姜, replacement: 薑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16998}}
   - {type: punctuation, offset: 1585, content: 。, id: KR2k0058_CHANT_019-bkkpn332}
   - {type: 'tls:seg', offset: 1585, content: '', id: KR2k0058_CHANT_019-2a.283}
   - {type: punctuation, offset: 1585, content: 《, id: KR2k0058_CHANT_019-bkkpn333}
@@ -794,12 +813,14 @@ markers:
   - {type: 'tls:seg', offset: 1592, content: '', id: KR2k0058_CHANT_019-2a.285}
   - {type: punctuation, offset: 1595, content: ，, id: KR2k0058_CHANT_019-bkkpn337}
   - {type: 'tls:seg', offset: 1595, content: '', id: KR2k0058_CHANT_019-2a.286}
+  - {type: substitution, offset: 1595, original: 姜, replacement: 薑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16998}}
   - {type: punctuation, offset: 1597, content: 。, id: KR2k0058_CHANT_019-bkkpn338}
   - {type: 'tls:seg', offset: 1597, content: '', id: KR2k0058_CHANT_019-2a.287}
   - {type: punctuation, offset: 1603, content: ，, id: KR2k0058_CHANT_019-bkkpn339}
   - {type: 'tls:seg', offset: 1603, content: '', id: KR2k0058_CHANT_019-2a.288}
   - {type: punctuation, offset: 1609, content: ，, id: KR2k0058_CHANT_019-bkkpn340}
   - {type: 'tls:seg', offset: 1609, content: '', id: KR2k0058_CHANT_019-2a.289}
+  - {type: substitution, offset: 1611, original: 姜, replacement: 薑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16998}}
   - {type: punctuation, offset: 1613, content: ，, id: KR2k0058_CHANT_019-bkkpn341}
   - {type: 'tls:seg', offset: 1613, content: '', id: KR2k0058_CHANT_019-2a.290}
   - {type: punctuation, offset: 1617, content: 。, id: KR2k0058_CHANT_019-bkkpn342}
@@ -808,6 +829,7 @@ markers:
   - {type: 'tls:seg', offset: 1621, content: '', id: KR2k0058_CHANT_019-2a.292}
   - {type: punctuation, offset: 1625, content: ，, id: KR2k0058_CHANT_019-bkkpn344}
   - {type: 'tls:seg', offset: 1625, content: '', id: KR2k0058_CHANT_019-2a.293}
+  - {type: substitution, offset: 1625, original: 逕, replacement: 徑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16737}}
   - {type: punctuation, offset: 1633, content: ，, id: KR2k0058_CHANT_019-bkkpn345}
   - {type: 'tls:seg', offset: 1633, content: '', id: KR2k0058_CHANT_019-2a.294}
   - {type: punctuation, offset: 1636, content: ，, id: KR2k0058_CHANT_019-bkkpn346}
@@ -831,6 +853,7 @@ markers:
   - {type: 'tls:seg', offset: 1675, content: '', id: KR2k0058_CHANT_019-2a.302}
   - {type: punctuation, offset: 1680, content: ，, id: KR2k0058_CHANT_019-bkkpn354}
   - {type: 'tls:seg', offset: 1680, content: '', id: KR2k0058_CHANT_019-2a.303}
+  - {type: substitution, offset: 1681, original: 逕, replacement: 徑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16737}}
   - {type: punctuation, offset: 1687, content: ，, id: KR2k0058_CHANT_019-bkkpn355}
   - {type: 'tls:seg', offset: 1687, content: '', id: KR2k0058_CHANT_019-2a.304}
   - {type: punctuation, offset: 1693, content: ，, id: KR2k0058_CHANT_019-bkkpn356}
@@ -883,6 +906,7 @@ markers:
   - {type: 'tls:seg', offset: 1806, content: '', id: KR2k0058_CHANT_019-2a.327}
   - {type: punctuation, offset: 1816, content: ，, id: KR2k0058_CHANT_019-bkkpn381}
   - {type: 'tls:seg', offset: 1816, content: '', id: KR2k0058_CHANT_019-2a.328}
+  - {type: substitution, offset: 1817, original: 逕, replacement: 徑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16737}}
   - {type: punctuation, offset: 1822, content: ，, id: KR2k0058_CHANT_019-bkkpn382}
   - {type: 'tls:seg', offset: 1822, content: '', id: KR2k0058_CHANT_019-2a.329}
   - {type: punctuation, offset: 1823, content: 《, id: KR2k0058_CHANT_019-bkkpn383}
@@ -901,12 +925,14 @@ markers:
   - {type: 'tls:seg', offset: 1857, content: '', id: KR2k0058_CHANT_019-2a.335}
   - {type: punctuation, offset: 1868, content: 。, id: KR2k0058_CHANT_019-bkkpn391}
   - {type: 'tls:seg', offset: 1868, content: '', id: KR2k0058_CHANT_019-2a.336}
+  - {type: substitution, offset: 1870, original: 逕, replacement: 徑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16737}}
   - {type: punctuation, offset: 1878, content: ，, id: KR2k0058_CHANT_019-bkkpn392}
   - {type: 'tls:seg', offset: 1878, content: '', id: KR2k0058_CHANT_019-2a.337}
   - {type: punctuation, offset: 1881, content: ，, id: KR2k0058_CHANT_019-bkkpn393}
   - {type: 'tls:seg', offset: 1881, content: '', id: KR2k0058_CHANT_019-2a.338}
   - {type: punctuation, offset: 1886, content: 。, id: KR2k0058_CHANT_019-bkkpn394}
   - {type: 'tls:seg', offset: 1886, content: '', id: KR2k0058_CHANT_019-2a.339}
+  - {type: substitution, offset: 1890, original: 逕, replacement: 徑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16737}}
   - {type: punctuation, offset: 1895, content: ，, id: KR2k0058_CHANT_019-bkkpn395}
   - {type: 'tls:seg', offset: 1895, content: '', id: KR2k0058_CHANT_019-2a.340}
   - {type: punctuation, offset: 1899, content: ，, id: KR2k0058_CHANT_019-bkkpn396}
@@ -928,6 +954,7 @@ markers:
   - {type: variant, offset: 1928, length: 1, content: 洛, krp: 田}
   - {type: punctuation, offset: 1930, content: ，, id: KR2k0058_CHANT_019-bkkpn400}
   - {type: 'tls:seg', offset: 1930, content: '', id: KR2k0058_CHANT_019-2a.345}
+  - {type: substitution, offset: 1932, original: 逕, replacement: 徑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16737}}
   - {type: variant, offset: 1934, length: 1, content: 城, SBCK: 楊宫}
   - {type: variant, offset: 1934, length: 1, content: 城, WYG: 楊宫}
   - {type: variant, offset: 1934, length: 1, content: 城, krp: 楊宫}
@@ -938,6 +965,7 @@ markers:
   - {type: variant, offset: 1936, length: 38, content: 魏甘露三年蜀遣姜維出洛谷圍長城即斯地也又東芒水從南來流注之芒水出南山芒谷北流, krp: 脱}
   - {type: punctuation, offset: 1941, content: ，, id: KR2k0058_CHANT_019-bkkpn402}
   - {type: 'tls:seg', offset: 1941, content: '', id: KR2k0058_CHANT_019-2a.347}
+  - {type: substitution, offset: 1943, original: 姜, replacement: 薑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16998}}
   - {type: punctuation, offset: 1948, content: ，, id: KR2k0058_CHANT_019-bkkpn403}
   - {type: 'tls:seg', offset: 1948, content: '', id: KR2k0058_CHANT_019-2a.348}
   - {type: punctuation, offset: 1951, content: ，, id: KR2k0058_CHANT_019-bkkpn404}
@@ -955,6 +983,7 @@ markers:
   - {type: 'tls:seg', offset: 1965, content: '', id: KR2k0058_CHANT_019-3a.4}
   - {type: punctuation, offset: 1972, content: ，, id: KR2k0058_CHANT_019-bkkpn408}
   - {type: 'tls:seg', offset: 1972, content: '', id: KR2k0058_CHANT_019-3a.5}
+  - {type: substitution, offset: 1974, original: 逕, replacement: 徑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16737}}
   - {type: variant, offset: 1975, length: 18, content: 玉女房水側山際有石室世謂之玉女房芒水, SBCK: 字案近刻}
   - {type: variant, offset: 1975, length: 18, content: 玉女房水側山際有石室世謂之玉女房芒水, WYG: 字}
   - {type: variant, offset: 1975, length: 18, content: 玉女房水側山際有石室世謂之玉女房芒水, krp: 字案近刻}
@@ -964,6 +993,7 @@ markers:
   - {type: 'tls:seg', offset: 1985, content: '', id: KR2k0058_CHANT_019-3a.7}
   - {type: punctuation, offset: 1991, content: 。, id: KR2k0058_CHANT_019-bkkpn411}
   - {type: 'tls:seg', offset: 1991, content: '', id: KR2k0058_CHANT_019-3a.8}
+  - {type: substitution, offset: 1995, original: 逕, replacement: 徑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16737}}
   - {type: variant, offset: 1999, length: 0, content: '', SBCK: 故城西又東北與一水合水上承盩厔縣南源盩厔南南泉案近刻訛作北逕其縣東又北逕思鄉城西又北注田溪田溪水又北流注于渭水也縣北有䝉蘢渠苑有䝉蘢源案近刻訛作縣上承渭水于郿縣東逕武功縣為成林渠風郿下云成國渠首受渭東北案此有脱誤漢書地理志右扶為蒙蘢渠至上林苑東逕縣北作縣苑案近刻訛亦曰靈軹渠刻訛作案渠近源河渠書以為引堵水書字為字案近刻脱徐廣曰一作諸川訛作水案近刻是也渭水又東逕槐里縣故城南字原本及案此十一此乃經所謂過槐里縣南也近刻竝訛作經今考小槐里至縣古犬丘邑也周懿王都}
   - {type: page-break, offset: 1999, content: '', id: KR2k0058_SBCK_019-2b}
   - {type: variant, offset: 1999, length: 0, content: '', WYG: 故城西又東北與一水合水上承盩厔縣南源案近刻訛作盩厔南南泉北逕其縣東又北逕思鄉城西又北注田溪田溪水又北流注于渭水也縣北有䝉蘢渠案近刻訛作縣苑有䝉蘢源上承渭水于郿縣東逕武功縣為成林渠案此有脱誤漢書地理志右扶風郿下云成國渠首受渭東北至上林苑為蒙蘢渠東逕縣北案近刻訛作縣苑亦曰靈軹渠案渠近刻訛作源河渠書以為引堵水案近刻脱書字為字徐廣曰一作諸川案近刻訛作水是也渭水又東逕槐里縣故城南案此十一字原本及近刻竝訛作經今考小槐里至此乃經所謂過槐里縣南也縣古犬丘邑也周懿王都}
@@ -1164,4 +1194,4 @@ markers:
   - {type: page-break, offset: 2050, content: '', id: KR2k0058_WYG_019-41b, image: WYG0573/WYG0573-0309b.png}
   - {type: variant, offset: 2050, length: 0, content: '', krp: 秦離宫無城故城之王莽更名常安訛作長案常近刻十二門東出北頭第一門本名宣平門王莽更名春王門正月亭一曰東都門刻作亦案一近其郭門亦曰東都門卽逄萌挂冠處也第二門本名淸明門一曰凱門王莽更名宣德門布恩亭刻作曰案名近内有藉田倉亦曰藉田門第三門本名霸城門王莽更名仁壽門無疆亭民見門色青又名靑城門或曰靑綺門亦曰青門門外舊出好瓜昔廣陵人邵平為秦東陵侯秦破為布衣種瓜此門瓜美故世謂之東陵瓜是以阮籍詠懷詩云昔聞東陵瓜近在青門外連畛拒阡陌子母相鉤帶指謂此門也南出東頭第一門本名覆盎門王莽更名永淸門長茂亭其南有下杜城應劭曰故杜陵之下聚落也故曰下杜門又曰端門北對長樂宫第二門本名安門亦曰鼎路門王莽更名光禮門顯樂亭北對武庫此四字案近刻脱第三門本名平門又曰便門在後光華門也下案此四字近刻訛王莽更名信平門誠正亭一曰西安門北對未央宫訛在顯樂亭下案此十字近刻西出南頭第一門本名章門王莽更名萬秋門億年亭亦曰光華門也訛作畢案華近刻第二門本名直門王莽更名直道門端路亭故龍樓門也張晏曰門樓有銅龍三輔黃圖曰長安西出第二門卽此門也第三門本名西城門亦曰雍門王莽更名章義門著義亭刻作誼案義近其水北入有函里民名曰函里門之下衍又曰光門四字案民近刻訛作氏又此句亦曰突門北出西頭第一門本名橫門王莽更名霸都門左幽亭如淳曰音光故曰光門其外郭有都門有棘門徐廣曰棘門在渭北孟康曰在長安北秦時宫門也如淳曰三輔黃圖曰棘門在橫門外按漢書徐厲軍于此備匈奴又有通門亥門也刻衍其字案此下近第二門本名厨門作洛門案近刻訛又曰朝門王莽更名建子門廣世亭一曰高門蘇林曰高門長安城北門也近刻衍案此下門四字一曰厨其内有長安廚官在東故名曰廚門也刻東案近訛作城訛作事名如淳曰今名廣門也第三門本名杜門亦曰利城門王莽更名進和門臨水亭其外有客舍故民曰客舍門水民訛作名案近刻外訛作又曰洛門也凡此諸門皆通逵九達三途洞開隱以金椎周以林木左出右入為往來之徑行者升降有上下之别漢成帝之為太子元帝嘗急召之太子出龍樓門不敢絶馳道西至直城門方乃得度上怪遲問其故以狀對上悦乃著令令太子得絶馳道也渭水東合昆明故渠渠上承昆明池東口東逕河池陂北脱陂字案近刻亦曰女觀陂又東合泬水亦曰漕渠又東逕長安縣南東逕明堂南舊引水為辟雍處在鼎路門東南七里其制上圓下方九宫十二堂訛作室案近刻四嚮五室訛作色案近刻堂北三百步有靈臺是漢平帝元始四年立訛作永始􅊨案元始近刻渠南有漢故圜丘成帝建始二年罷雍五畤始祀皇天上帝于長安南郊應劭曰天郊在長安南卽此也故渠之北有白亭博望苑漢武帝為太子立使通賔客從所好也太子巫蠱事發斫杜門東出史良娣死葬于苑北宣帝以為戾園以倡優千人樂思后園廟故亦曰千鄉故渠又東而北屈逕青門外與泬水枝渠㑹渠上承泬水于章門西飛渠引水入城東為倉池池在未央宫西池中有漸臺漢兵起王莽死于此臺又東逕未央宫北高祖在關東令蕭何成未央宫何斬龍首山而營之山長六十餘里頭臨渭水刻訛作案臨近水字于脱尾達樊川頭高二十丈尾漸下高五六丈土色赤而堅云昔有黑龍從南山出飲渭水其行道因山成跡山卽基闕不假築高出長安城北有玄武闕卽北闕也東有蒼龍闕闕内有閶闔止車諸門未央殿東有宣室玉堂麒麟含章白虎鳳皇朱雀鵷鸞昭陽諸殿天祿石渠麒麟三閣未央宫北卽桂宫也周十餘里内有明光殿走狗臺柏梁臺舊乘複道用相逕通故張衡西京賦曰鉤陳之外閣道穹隆屬長樂與明光窿下脱屬字案隆近刻作逕北通于桂宫故渠出二宫之間謂之明渠也又東歴武庫北舊樗里子葬于此樗里子名疾秦惠王異母弟也滑稽多智秦人號曰智囊葬于昭王廟西渭南隂鄉樗里故俗謂之樗里子云我百歲後是有天子之宫夾我墓疾以昭王七年卒訛作穴案疾近刻葬于渭南章臺東至漢長樂宫在其東未央宫在其西武庫直其墓秦人喭曰力則任鄙智則樗里是也明渠又東逕漢高祖長樂宫北本秦之長樂宫也周二十里殿前列銅人殿西有長信長秋永壽永昌諸殿殿之東北有池池北有層臺俗謂是池為酒池非也故渠北有樓豎漢京兆尹司馬文預碑脱豎字案近刻故渠又東出城分為二渠卽漢書所謂王渠者也蘇林曰王渠官渠也王宫家渠也案近刻訛作猶今御溝矣晉灼曰渠名也在城東覆盎門外刻訛作霸門案覆盎門近一水逕楊橋下卽靑門橋也側城北逕鄧艾祠西而北注渭今無水其一水右入昆明故渠入昆明故六字案近刻脱水右東逕奉明縣廣城鄉之廉明苑南訛作廣案亷近刻史皇孫及王夫人葬于郭北宣帝遷苑南孫及王夫人七字案此下近刻衍史王卜以為悼園益園民千六百家立奉明縣以奉二園園在東都門昌邑王賀自霸御法駕郎中令龔遂驂乘至廣明東都門是也故渠東北逕漢太尉夏侯嬰冢西葬日柩馬悲鳴輕車罔進下得石槨銘云于嗟滕公居此室後今斯原夾二水也下朱謀㙔移此案其内有長安㕑官至此原本訛在故遂葬焉冢在城東八里飲馬橋南四里故時人謂之馬冢故渠又北分為二渠東逕虎圏南而東入霸一水北合渭今無水之西如北一里西字下近刻多從案故遂葬焉至此原本訛在後陵舊今考故渠又北以下乃注内叙昆明故渠所終朱朱謀㙔本截謂之馬冢以上二十三字移于此餘仍察耳氏不又東過霸陵縣北霸水從縣西北流注之在今長安縣案長安故城而華隂又在其東渭水西來由長安霸陵鄭縣乃至華西北霸陵故城在今咸寧縣東鄭縣故城在今華州北接以東入于河近刻多從朱謀㙔本長安之後次鄭縣隂入河原本經文于長安之後次華隂次鄭縣次霸陵渠散在數處漫無首尾紛糾難理今悉以地之方向比次華隂次霸陵皆夫之注内訛舛尤甚其所敘成國等之是正次推勘為霸者水上地名也訛在水字下案者字近刻古曰滋水矣秦穆公霸世更名滋水為霸水以顯霸功水出藍田縣藍田谷所謂多玉者也西北有銅谷水訛作公案谷近刻次東有輞谷水訛作輕案輞近刻二水合而西注衍之字案近刻下又西流入埿水作渥下同案埿近刻訛埿水又西逕嶢關北歴嶢栁城作栁嶢城案近刻訛東西有二城魏置靑埿軍于城内刻訛作案靑近同淸下世亦謂之靑埿城也秦二世三年漢祖入自武關攻秦趙高遣將距于嶢關者也土地記曰藍田縣南有嶢關地名嶢栁道通荆州晉地道記曰關當上洛縣西北埿水又西北流入霸霸水又北歴藍田川逕藍田縣東訛作也案近刻竹書紀年梁惠成王三年刻脱案近字成秦子向命為藍君蓋子向之故邑也川有漢臨江王榮冢景帝以罪徵之將行祖于江陵北門車軸折父老泣曰吾王不反矣榮至中尉郅都急切責王王年少恐而自殺葬于是川有燕數萬銜土置冢上百姓矜之霸水又左合滻水歴白鹿原東卽霸川之西故芷陽矣史記秦襄王葬芷陽者是也訛在也字下案是字近刻謂之霸上漢文帝葬其上謂之霸陵上有四出道以瀉水在長安東南三十里故王仲宣賦詩云南登霸陵岸迴首望長安漢文帝嘗欲從霸陵上西馳下峻坂陵上二字案近刻脱袁盎攬轡于此處上曰將軍怯也盎曰臣聞千金之子坐不垂堂百金之子立不倚衡聖人不乘危今馳不測如馬驚車敗奈高廟何上乃止霸水又北長水注之水出杜縣白鹿原訛作源案近刻其水西北流謂之荆溪衍溪水二字案此下近刻又西北左合狗枷川水水有二源西川上承磈山之斫槃谷次東有苦谷二水合而東北流逕風涼原西關中圖曰麗山之西川中有阜名曰風涼原在磈山之隂雍州之福地卽是原也脱也字案近刻其水傍溪北注原上有漢武帝祠其水右合東川水出南山之石門谷次東有孟谷脱次東案近刻字有三次東有大谷次東有雀谷次東有土門谷刻脱案近字次五水北出谷脱出字案近刻西北歴風涼原東又北與西川㑹原為二水之㑹亂流北逕宣帝許后陵東下近案此而字刻衍北去杜陵十里斯川于是有狗枷之名川東亦曰白鹿原也上有狗枷堡三秦記曰麗山西有白鹿原原上有狗枷堡秦襄公時有大狗來下有賊則狗吠之刻衍故字案此下近一堡無患故川得厥目焉川水又北逕杜陵東元帝初元元年葬宣帝杜陵北去長安五十里陵之西北有杜縣故城秦武公十一年縣之漢宣帝元康元年以杜東原上為初陵更名杜縣為杜陵刻衍也字案此下近王莽之饒安也其水又北注荆溪荆溪水又北逕霸縣訛作入案逕近刻又有温泉入焉水發自原下入荆溪水亂流注于霸俗謂之滻水非也史記音義文帝出安門注云在霸陵縣有故亭卽郡國志所謂長門亭也史記云霸滻長水也雖不在祠典以近咸陽秦漢都涇渭長水盡得比大川之禮昔文帝居霸陵北臨厠指新豐路示慎夫人曰此走邯鄲道也因使慎夫人鼓瑟上自倚瑟而歌悽愴悲懷顧謂羣臣曰以北山石為槨用紵絮斮陳漆其間豈可動哉釋之曰使其中有可欲雖錮南山猶有隙使無可欲雖無石槨又何戚焉文帝曰善拜廷尉韋昭曰高岸夾水為厠今斯原夾二水也此原本訛在後灌水又案又東過霸陵縣北至藕原東東南注于渭之後今改正北注于渭之後朱謀㙔本訛在又逕霸水又北㑹兩川又北故渠右出焉訛作源左案渠右近刻霸水又北逕王莽九廟南王莽地皇元年博徵天下工匠壞撤西苑建章諸宫館十餘所取材瓦以起九廟算及吏民以義入錢穀助成九廟廟殿皆重屋太初祖廟東西南北各四十丈高十七丈餘廟半之為銅薄櫨飾以金銀雕文窮極百工之巧褫高增下功費數百巨萬卒死者萬數霸水又北逕枳道在長安縣東十三里王莽九廟在其南漢世有白蛾羣飛訛作鶖案蛾近刻自東都門過枳道刻有于字案過下近吕后祓除于霸上還見倉狗㦸脅于斯道也水上有橋謂之霸橋地皇三年霸橋木災自東起卒數千以水汎沃救不滅晨燌夕盡王莽惡之下書曰甲午火橋乙未立春之日也予以神明聖祖黃虞遺統受命至于地皇四年為十五年正以三年終冬正以其二十字案近刻脱聖祖至絶滅霸駁之橋欲以興成新室統一長存之道其名霸橋脱橋字案近刻為長存橋霸水又北左納漕渠絶霸右出焉東逕霸城北又東逕子楚陵北皇甫謐曰秦莊王葬于芷陽之麗山陽近案芷芒蕩刻訛作京兆東南霸陵山劉向曰莊王大其名立墳者也戰國䇿曰莊王字異人更名子楚故世人猶以子楚名陵又東逕新豐縣右㑹故渠渠上承霸水近案渠字刻脱一東北逕霸城縣故城南刻脱城字案霸城縣近漢文帝之霸陵縣也刻衍漢字案陵下近王莽更之曰水章魏明帝景初元年帝黃初元年案近刻訛作文徙長安金狄重不可致因留霸城南人有見薊子訓與父老共摩銅人曰正見鑄此時計爾日已近五百年矣其已訛作似案近刻爾訛作故渠又東北逕劉更始冢西更始二年為赤眉所殺故侍中劉恭夜往取而埋之光武使司徒鄧禹收葬于霸陵縣更始尚書僕射行大將軍事鮑永持節安集河東聞更始死歸世祖累遷司隷校尉行縣經更始墓經案作逕近刻遂下拜哭盡哀而去帝問公卿大中大夫張湛曰仁不遺舊忠不忘君行之高者帝乃釋刻衍之字案此下近又東北逕新豐縣右合漕渠訛作又案右近刻漢大司農鄭當時所開也以渭難漕命齊水工徐伯發卒穿渠引渭其渠自昆明池訛作今源案其渠近刻南傍山原東至于河且田且漕大以為便今無水此二字案近刻脱霸水又北逕秦虎圏東列士傳曰秦昭王㑹魏王魏王不行使朱亥奉璧一雙秦王大怒置朱亥虎圏中亥瞋目視虎眥裂血出濺虎虎不敢動卽是處也霸水又北入于渭水渭水又東㑹成國故渠渠魏尚書左僕射衛臻征蜀所開也號成國渠引以澆田刻衍故字案田上近其瀆上承汧水于陳倉東東逕郿及武功槐里縣北渠左有安定梁嚴冢碑碣尚存又東逕漢武帝茂陵南刻脱案近二字又東故槐里之茂鄉也應劭曰帝自為陵刻衍武字案帝上近在長安西北八十餘里漢武帝故事曰帝崩後見形謂陵令薛平曰吾雖失勢猶為汝君奈何令吏卒上吾陵磨刀劒乎自今以後可禁之平頓首謝因不見推問陵傍果有方石可以為礪吏卒常盜磨刀劒霍光欲斬之張安世曰神道茫昧不宜為法乃止故阮公詠懷詩曰失勢在須臾帶劒上吾丘陵之西而北一里前于嗟滕公居此室下朱謀㙔移此考其文義案霸水又北㑹兩川至此句西字止原本訛在故渠所逕也前後皆敘成國卽李夫人冢冢形三成世謂之英陵李夫人墓在茂陵西北一里俗名英陵案英原本及近刻竝訛作莢三輔黃圖云夫人兄延年知音尤善歌舞帝愛之每為新聲變曲聞者莫不感動常侍上起舞歌曰北方有佳人絶世而獨立一顧傾人城再顧傾人國寧不知傾城復傾國刻訛作案復近與佳人難再得上曰世豈有此人乎平陽主曰延年女弟上召見之妖麗善歌舞得幸早卒上憫念之以后禮葬訛作厚案后近刻悲思不已賦詩悼傷故渠又東逕茂陵縣故城南武帝建元二年置地理志曰宣帝縣焉王莽之宣成也故渠又東逕龍泉北今人謂之溫泉非也渠北故坂北卽龍淵廟訛作此案北近刻如淳曰三輔黃圖有龍淵宫今長安城西有其廟處作其處黄案近刻訛蓋宫之遺也故渠又東逕姜原北渠北有漢昭帝陵刻有平字案陵上近東南去長安七十里又東逕平陵縣故城南地理志曰昭帝置王莽之廣利也故渠之南有竇氏泉北有徘徊廟又東逕漢大將軍魏其侯竇嬰冢南又東逕成帝延陵南東逕二字案近刻脱陵之東北五里卽平帝康陵坂也故渠又東逕渭陵南脱南字案近刻元帝永光四年訛作永元案永光近刻以渭城壽陵亭原上為初陵詔不立縣邑又東逕哀帝義陵南又東逕惠帝安陵南脱東字案近刻陵北有安陵縣故城刻衍也字案此下近地理志曰惠帝置王莽之嘉平也渠側有杜郵亭又東逕渭城北地理志曰縣有蘭池宫秦始皇微行逢盜于蘭池今不知所在刻有也字案此下近又東逕長陵南亦曰長山也陵案不得爲湖縣西下今考文義亦敘成國故渠所逕上之西而北一里而字起至此原本及近刻竝訛在後後無所謂故渠者也下地望連比具有首尾秦名天子冢曰山漢曰陵故通曰山陵矣風俗通曰陵者天生自然者也今王公墳壠稱陵春秋左傳曰南陵夏后臯之墓也春秋説題辭曰丘者墓也冢者種也種墓也羅倚于山分卑尊之名者也三秦記曰長城北有平原廣數百里民案亦曰長山也下原本及近刻竝接以以秦名云云今訂正移于後井汲巢居井深五十尺方接故渠又東逕漢丞相周勃冢南冢北有亞夫冢故渠東南謂之周氏曲又東南逕漢景帝陽陵南脱陽字案近刻又東南注于渭今無水渭水又東逕霸城縣北脱城字案近刻與高陵分水水南有定陶恭王廟傅太后陵元帝崩傅昭儀隨王歸國稱定陶太后後十年恭王薨子代為王徵為太子太子卽帝位立恭王寢廟于京師比宣帝父悼皇故事元壽元年傅后崩合葬渭陵潘岳關中記漢帝后同塋則為合葬不共陵也諸侯皆如之恭王廟在霸城西北廟西北卽傅太后陵不與元帝同塋渭陵非謂元帝陵也蓋在渭水之南故曰渭陵也陵與元帝齊者謂同十二丈也王莽奏毁傅太后冢冢崩壓殺數百人開棺臭聞數里訛作月案近刻公卿在位皆阿莽㫖入錢帛遣子弟及諸生四夷凡十餘萬人操持作具助將作掘傅后冢二旬皆平周棘其處以為世戒今其處積土猶高世謂之增墀又亦謂之增阜俗亦謂之成帝初陵處所未詳也渭水又逕平阿侯王譚墓北冢次有碑左則涇水注之渭水又東逕鄣縣西蓋隴西郡之鄣徙也渭水又東得白渠枝口又東與五丈渠合水出雲陽縣石門山謂之淸水東南流逕黃嶔山西又南入祋祤縣歴原南出謂之淸水口東南流絶鄭渠又東南入高陵縣逕黃白城西本曲梁宫也南絶白渠屈而東流謂之曲梁水又東南逕高陵縣故城北東南絶白渠瀆又東南入萬年縣謂之五丈渠又逕藕原東東南流注于渭周勃冢南至此原本及案故渠又東逕漢丞相水下考其文義仍敘成國故渠其入渭在景陵之東近刻竝訛在後白渠首起谷口尾入櫟陽是也今無次成帝延陵次元帝渭陵次哀帝義陵次惠帝安陵南渠自西而東逕漢諸陵先武帝茂陵次昭帝平陵長安城西北八十里平陵在長安西北七十里延陵次高帝長陵次景帝陽陵據三輔黃圖所記茂陵在義陵在扶風渭城西北原上去長安四十六里安陵在扶風去長安六十二里渭陵在長安北五十六里城三十五里陽陵在長安城東北四十五里注文前在長安城北三十五里去長陵十里長陵亦去長安三輔黃圖諸陵里數參之無不脗合後錯紊數處其脈絡條貫可尋又以渭水右逕新豐縣故城北東與魚池水會水出麗山東北訛作也此案近刻北水字下又衍本導源北流後秦始皇葬于山北水過而曲行東注北轉始皇造陵取土其地汙深水積成池謂之魚池也訛作池案近刻在秦皇陵東北五里周圍四里池水西北流逕始皇冢北秦始皇大興厚葬營建冢壙于麗戎之山一名藍田其隂多金其陽多玉始皇貪其美名因而葬焉斬山鑿石下錮三泉訛作涸案錮近刻以銅為槨旁行周迴三十餘里上畫天文星㝛之象下以水銀為四瀆百川五嶽九州具地理之勢宫觀百官奇器珍寶充滿其中令匠作機弩有所穿近輒射之以人魚膏為燈燭取其不滅者久之後宫無子者皆使殉葬甚衆墳高五丈周迴五里餘作者七十萬人積年方成而周章百萬之師已至其下乃使章邯領作者以禦難弗能禁項羽入關發之以三十萬人三十日運物不能窮關東盜賊銷槨取銅牧人尋羊燒之火延九十日不能滅北對鴻門十里池水又西北流水之西南有温泉世以療疾三秦記曰麗山西北有温水祭則得入不祭則爛人肉俗云始皇與神女遊而忤其旨神女唾之生瘡其旨神女七宇案近刻脱遊而忤始皇謝之神女為出温水後人因以澆洗瘡張衡温泉賦序曰余出麗山觀温泉浴神井嘉洪澤之普施乃為之賦云此湯也不使灼人形體矣池水又逕鴻門西又逕新豐縣故城東故麗戎地也高祖王關中太上皇思東歸故象舊里制兹新邑立城社樹枌榆令街庭若一分置豐民以實兹邑故名之為新豐也漢靈帝建寧三年改為都鄉封段熲為侯國後立隂槃城其水際城北出世謂是水為隂槃水訛作北城又案城北近刻字脱出又北絶漕渠北注于渭訛作槃溝案渠北近刻渭水又東逕鴻門北舊大道北下坂口名也坂下坂名也案近刻訛作右有鴻亭古有鴻寧案近刻訛作漢書高祖將見項羽楚漢春秋曰項王在鴻門亞父曰吾使人望沛公其氣衝天五色采相繆脱采字案近刻或似龍或似雲非人臣之氣作相案近刻可誅之刻有漢字案此下近高祖會項羽范增目羽羽不應樊噲杖盾撞人入食豕肩于此羽壯之郡國志曰新豐縣東有鴻門亭者也郭緣生述征記此三字案近刻脱或云霸城南門曰鴻門也項羽將因會危高祖羽仁而弗斷范增謀而不納項伯終䕶高祖以獲免旣抵霸上遂封漢王按漢書注鴻門在新豐東十七里則霸上應百里按史記項伯夜馳告張良良與俱見高祖仍使夜返考其道里不容得爾今父老傳在霸城南門數十里于理為得按緣生此記雖歴覽史漢述行涂經見可謂學而不思矣今新豐縣故城東三里有坂長二里餘塹原通道南北洞開有同門狀謂之鴻門孟康言在新豐東十七里無之蓋指縣治而言非謂城也訛作地案城近刻自新豐故城西至霸城五十里霸城西十里則霸水西二十里則長安城應劭曰霸水上地名在長安東二十里卽霸城是也高祖舊停軍處東去新豐旣逺何由項伯夜與張良共見高祖乎推此言之知緣生此記乖矣渭水又東石川水南注焉渭水又東戲水注之水出麗山馮公谷東北流又北逕麗戎城東春秋晉獻公五年伐之獲麗姬于是邑麗戎男國也姬姓秦之麗邑矣又北右總三川逕鴻門東又北逕戲亭東應劭曰戲弘農湖縣西界也地隔諸縣不得為湖縣西至此原本及近刻竝訛在南案渭水右逕新豐縣故城北潼縣東北渭水逕鄣縣而東與新豐地相連比今改出符石下考鄣縣在今臨潼縣西北新豐故城在臨正蘇林曰戲邑名在新豐東南四十里訛作三案四近刻孟康曰乃水名也今戲亭是也昔周幽王悦襃姒姒不笑王乃擊鼓舉烽以徵諸侯諸侯至諸侯二字案近刻脱無寇襃姒乃笑王甚悦之及犬戎至王又舉烽以徵諸侯諸侯不至遂敗幽王于戲水之上身死于麗山之北故國語曰幽滅者也漢成帝建始二年造延陵為初陵以為非吉于霸曲亭南更營之吉字于字案近刻脱鴻嘉元年于新豐戲郷為昌陵縣以奉初陵永始元年詔以昌陵卑下客土疏惡不可為萬歲居其罷陵作令吏民反故徙將作大匠解萬年燉煌訛作延案萬近刻關中記曰昌陵在霸城東二十里取土東山與粟同價所費巨萬積年無成卽此處也戲水又北分為二水竝注渭水渭水又東泠水入焉水南出肺浮山蓋麗山連麓而異名也北會三川統歸一壑訛作三案一近刻歴隂槃新豐兩原之間北流注于渭渭水又東酋水南出倒虎山首又脱出字案酋近刻訛作西總五水單流逕秦步高宫東刻衍注字案流下近世名市丘城訛作立市案市丘近刻歴新豐原東而北逕步壽宫西又北入渭渭水又東得西陽水又東得東陽水竝南出廣鄉原北垂俱北入渭戲邑名至案蘇林曰今考文義乃敘戲水所逕首尾連貫不得雜于東西此原本及近刻竝訛在後鄭縣令裴畢字君先立下之間石橋水渭水又東逕下邽縣故城南秦伐邽置邽戎于此有上邽故加下也渭水又東與竹水合水南出竹山北逕媚加谷刻作郿案媚近歴廣鄉原東俗謂之大赤水北流注于渭渭水又東得白渠口大始二年趙國中大夫白公奏穿渠引涇水首起谷口訛作日案首近刻出于鄭渠南名曰白渠民歌之曰田于何所池陽谷口鄭國在前白渠起後訛作在案起近刻卽水所始也刻訛作案始近治東逕宜春城南又東南逕池陽城北枝瀆出焉東南歴藕原下刻作逕案歴近又東逕鄣縣故城北又東二字案近刻脱東南入渭今無水白渠又東枝渠出焉東南逕高陵縣故城北地理志曰左輔都尉治王莽之千春也太康地記謂之曰高陸也車頻秦書曰苻堅建元十四年十二年案近刻作高陸縣民穿井得龜大二尺六寸背文負八卦古字堅以石為池養之十六年而死取其骨以問吉凶名為客龜大卜佐高魯夢客龜言脱魯字案近刻我將歸江南不遇死于秦魯于夢中自解曰刻訛作案魯近曾龜三萬六千歲而終終必亡國之徵也為謝玄破于淮肥自縊新城浮圖中秦祚因卽淪矣又東逕櫟陽城北史記秦獻公二年城櫟陽自雍徙居之十八年雨金于是處也項羽以封司馬欣為塞王按漢書高帝克關中始都之脱克字案近刻王莽之師亭也刻訛作案亭近高後漢建武二年封驃騎大將軍景丹為侯國丹讓世祖曰富貴不還故鄉如衣錦夜行故以封卿白渠又東逕秦孝公陵北又東南逕居陵城北蓮芍城南又東注金氏陂又東南注于渭故漢書溝洫志曰白渠首起谷口脱白字案近刻尾入櫟陽是也今無水又東逕案渭水之名者也下考下邽故城在今渭南縣東北直新豐下邽縣故城南至此原本及近刻竝訛在前分卑尊入成國渠中今改正之東鄭縣之西不得雜又東過鄭縣北渭水又東逕巒都城北故蕃邑殷契之所居世本曰契居蕃闞駰曰蕃在鄭西然則今巒城是矣俗名之赤城水曰赤水非也苻健入秦據此城以抗杜洪小赤水卽山海經之灌水也水出石脆之山北逕蕭加谷于孤柏原西訛作相案柏近刻東北流與禺水合刻訛作案禺近愚水出英山北流與招水相得刻衍水字案此下近亂流西北注于灌灌水又北注于渭此原本訛在前又逕藕原案經文又東過鄭縣北至之馬冢後辯詳又東過霸陵縣北下東東南流注于渭後朱謀㙔本訛在謂渭水又東西石橋水南出馬嶺山積石據其東麗山距其西源泉上通懸流數十與華岳同體其水北逕鄭城西水上有橋橋雖崩褫舊跡猶存東去鄭城十里故世以橋名水也而北流注于渭闞駰謂之新鄭水渭水又東逕鄭縣故城北史記秦武公十年縣之鄭桓公友之故邑也漢書薛瓚注言周自穆王已下都于西鄭不得以封桓公也幽王旣敗虢儈又滅遷居其地國于鄭父之丘是為鄭桓公無封京兆之文余按遷史記考春秋國語世本言周宣王二十二年封庶弟友于鄭又春秋國語竝言桓公為周司徒以王室將亂謀于史伯而寄帑與賄于虢儈之間幽王霣于戲近刻案霣卒作鄭桓公死之平王東遷鄭武公輔王室滅虢儈而兼其土故周桓公言于王曰我周之東遷晉鄭是依乃遷封于彼訛作及案乃近刻左傳隱公十一年鄭伯謂公孫獲曰吾先君新邑于此其能與許爭乎是指新鄭為言矣刻衍其字案是下近然班固應劭鄭玄皇甫謐裴頠王隱闞駰及諸述作者咸以西鄭為友之始封近刻有案此下字也賢于薛瓚之單説也無宜違正經而從逸錄矣赤眉樊崇于郭北設壇訛作鄭案郭近刻祀城陽景王而尊右挍卒史劉俠卿牧牛兒盆子為帝年十五被髮徒跣為具絳單衣半頭赤幘直綦履顧見衆人拜恐畏欲啼號年建世後月餘乘白蓋小車與崇及尚書一人相隨向鄭北渡渭水卽此處也城南山北有五部神廟東南向華岳廟前有碑後漢光和四年鄭縣令河東裴畢字君先立及近刻竝訛在又逕符禺之山北案渭水又東西石橋水至此原本則灌水而符禺之水逺在華隂之東今改正流入于渭下考西石橋水東去鄭城十里西渭水又東與東石橋水會脱東字案近刻故沈水也水南出馬嶺山北流逕武平城東按地理志左馮翊有武城縣王莽之桓城也石橋水又逕鄭城東水有故石梁述征記曰鄭城東西十四里脱西字案近刻各有石梁者也又北逕沈陽城北脱陽字案近刻注于渭此三字案近刻脱漢書地理志左馮翊有沈陽縣王莽更之曰制昌也蓋藉水以取稱矣渭水又東敷水注之水南出石山之敷谷北逕告平城東耆舊所傳言武王伐紂告太平于此故城得厥名非所詳也敷水又北逕集靈宫西地理志曰華隂縣有集靈宫武帝起故張昶華嶽碑稱漢武慕其靈築宫在其後而北流注于渭渭水又東糧餘水注之脱糧字案近刻水南出糧餘山之隂訛作良案糧近刻北流入于渭俗謂之宣水也渭水又東合黃酸之水世名之為千渠水訛作于案千近刻水南出升山北流注于渭渭水又東逕平舒城北城側枕渭濵半破淪水南面通衢昔秦始皇之將亡也江神素車白馬道華山下返璧于華隂平舒道曰為遺鎬池君使者致之乃二十八年渡江所沈璧也卽江神返璧處也渭水之陽卽懷德縣界也城在渭水之北沙苑之南卽懷德縣故城也世謂之高陽城非矣地理志曰禹貢北條荆山在南山下有荆渠卽夏后鑄九鼎處也王莽更縣曰德驩渭水又東逕長城北長澗水注之水南出太華之山側長城東而北流注于渭水史記秦孝公元年楚魏與秦接界魏築長城自鄭濵洛者也又東過華隂縣北洛水入焉闞駰以為漆沮之水也作焉案近刻曹瞞傳曰操與馬超隔渭水每渡渭輙為超騎所衝突地多沙不可築城婁子伯説今寒可起沙為城以水灌之一㝛而成操乃多作縑嚢以堙水夜汲作城比明城立明城三字案近刻脱比于是水之次也渭水逕縣故城北春秋之隂晉也秦惠文王五年改曰寧秦漢高帝八年更名華隂王莽之華壇也訛作疆案壇近刻縣有華山山海經曰其高五千仞削成而四方逺而望之又若華狀西南有小華山也韓子曰秦昭王令工施鉤梯上華山以節柏之心為博箭長八尺棊長八寸而勒之曰昭王嘗與天神博于是神仙傳曰中山衛叔卿嘗乘雲車駕白鹿見漢武帝帝將臣之叔卿不言而去武帝悔求得其子度世令追其父度世登華山脱山字案近刻見父與數人博于石上勑度世令還山層雲秀誤重一案近刻字山故能懷靈抱異耳山上有二泉東西分流至若山雨滂湃洪津泛灑挂溜騰虚直瀉山下有漢文帝廟魏文帝三廟案近刻訛作漢廟有石闕數碑一碑是建安中立漢鎮逺將軍段煨更脩祠堂碑文漢給事黃門侍郎張昶造昶自書之文帝作元帝案近刻訛又刊其二十餘字二書存垂名海内訛作重案垂近刻又刊侍中司隸挍尉鍾繇弘農太守毌丘儉姓名廣六行鬱然脩平訛作循案脩近刻是太康八年弘農太守河東衛叔始為華隂令河東裴仲恂役其逸力脩立壇廟夾道樹柏迄于山隂事見永興元年華百石所造碑渭水又東沙渠水注之水出南山北流西北入長城作長安城案近刻訛城自華山北達于河訛作逕案建近刻華嶽銘曰秦晉爭其祠立城建其左者也郭著述征記指證魏之立長城長城在後不水刻作溝案渠近水卽符禺之水也訛作愚案禺近刻南出符石渭案近刻卽接渠水又北注于渭下水又東逕定城北至此原本及又逕符禺之山北流入于渭謀㙔本訛在灌水又北注于渭下符禺訛作案此十一字原本訛在長安城北門也下朱禺之水所終今改正觀愚考其文義係敘符東入于河春秋之渭汭也左傳閔公二年虢公敗犬戎于渭隊服䖍曰隊謂汭也杜預曰水之隈曲曰汭王肅云汭入也吕忱云汭者水相入也水會卽船司空所在矣地理志曰渭水東至船司空入河服䖍曰縣名都官三輔黃圖有船庫官後改為縣王莽之船利者也水經注卷十九}
   back: []
-hash: sha256:c6213bf1a29022ab21ba4627dff75ad4bf4f1e44839c899ac83fbbd75022caa4
+hash: sha256:b7bb5aaeaa09490c2464e51e62984ff16c9759095a18ed4cd5e4b95df2aed90f
