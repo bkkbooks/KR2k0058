@@ -9,6 +9,7 @@ markers:
   - {type: variant, offset: 0, length: 39, content: 御製題武英殿聚珍版十韻有序校輯永樂大典内之散簡零編並蒐訪天下遺籍不下萬餘種彚爲, WYG: 欽定}
   - {type: page-break, offset: 0, content: '', id: KR2k0058_WYG_000-1a, image: WYG0573/WYG0573-0001a.png}
   - {type: punctuation, offset: 11, content: (, id: KR2k0058_krp_000-bkkpn1}
+  - {type: 'voice:problem', offset: 11, length: 0, id: KR2k0058_krp_000-bkkvprob1, source: parens, bucket: front, code: unmatched-open, message: unmatched '(' at offset 11}
   body:
   - {type: punctuation, offset: 0, content: ), id: KR2k0058_krp_000-bkkpn1}
   - {type: 'kr:newline', offset: 0, content: '
@@ -16,6 +17,7 @@ markers:
       ', id: KR2k0058_krp_000-bkkkrnewl1}
   - {type: line-break, offset: 0, content: '', id: KR2k0058_SBCK_000-1a02}
   - {type: indent, offset: 0, content: 　, id: KR2k0058_krp_000-bkkind1}
+  - {type: 'voice:problem', offset: 0, length: 0, id: KR2k0058_krp_000-bkkvprob2, source: parens, bucket: body, code: stray-close, message: unexpected ')' at offset 0 with no matching '('}
   - {type: variant, offset: 9, length: 1, content: 簡, SBCK: 􅂤}
   - {type: 'kr:newline', offset: 20, content: '
 
@@ -2666,4 +2668,4 @@ markers:
 
       ', id: KR2k0058_krp_000-bkkkrnewl478}
   back: []
-hash: sha256:144a995f7a65b52aa96812df46d2fd4b532597797306612295105bf9c76d7ce1
+hash: sha256:242bd42dfc15c30ffec969752b1cd5e7038e2964e0019fe88fa8c00b32396f3e

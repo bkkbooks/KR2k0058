@@ -60,6 +60,7 @@ markers:
   - {type: indent, offset: 101, content: 　, id: KR2k0058_krp_021-bkkind12}
   - {type: punctuation, offset: 113, content: (, id: KR2k0058_krp_021-bkkpn1}
   - {type: variant, offset: 113, length: 3, content: 訛作遘, WYG: ''}
+  - {type: voice, offset: 113, length: 7, name: note, id: n1}
   - {type: punctuation, offset: 116, content: /, id: KR2k0058_krp_021-bkkpn2}
   - {type: punctuation, offset: 120, content: ), id: KR2k0058_krp_021-bkkpn3}
   - {type: variant, offset: 120, length: 0, content: '', WYG: 訛作遘}
@@ -74,6 +75,7 @@ markers:
   - {type: indent, offset: 124, content: 　, id: KR2k0058_krp_021-bkkind13}
   - {type: punctuation, offset: 139, content: (, id: KR2k0058_krp_021-bkkpn4}
   - {type: variant, offset: 139, length: 3, content: 訛作黄, WYG: ''}
+  - {type: voice, offset: 139, length: 7, name: note, id: n2}
   - {type: punctuation, offset: 142, content: /, id: KR2k0058_krp_021-bkkpn5}
   - {type: punctuation, offset: 146, content: ), id: KR2k0058_krp_021-bkkpn6}
   - {type: variant, offset: 146, length: 0, content: '', WYG: 訛作黄}
@@ -94,6 +96,7 @@ markers:
   - {type: indent, offset: 187, content: 　, id: KR2k0058_krp_021-bkkind16}
   - {type: punctuation, offset: 191, content: (, id: KR2k0058_krp_021-bkkpn7}
   - {type: variant, offset: 191, length: 0, content: '', WYG: 案近刻脫}
+  - {type: voice, offset: 191, length: 8, name: note, id: n3}
   - {type: punctuation, offset: 195, content: /, id: KR2k0058_krp_021-bkkpn8}
   - {type: variant, offset: 195, length: 4, content: 案近刻脫, WYG: ''}
   - {type: punctuation, offset: 199, content: ), id: KR2k0058_krp_021-bkkpn9}
@@ -167,6 +170,7 @@ markers:
   - {type: indent, offset: 398, content: 　, id: KR2k0058_krp_021-bkkind27}
   - {type: punctuation, offset: 411, content: (, id: KR2k0058_krp_021-bkkpn10}
   - {type: variant, offset: 411, length: 0, content: '', WYG: 案此下近刻}
+  - {type: voice, offset: 411, length: 10, name: note, id: n4}
   - {type: punctuation, offset: 416, content: /, id: KR2k0058_krp_021-bkkpn11}
   - {type: variant, offset: 416, length: 5, content: 案此下近刻, WYG: ''}
   - {type: punctuation, offset: 421, content: ), id: KR2k0058_krp_021-bkkpn12}
@@ -191,6 +195,7 @@ markers:
   - {type: indent, offset: 463, content: 　, id: KR2k0058_krp_021-bkkind30}
   - {type: punctuation, offset: 472, content: (, id: KR2k0058_krp_021-bkkpn13}
   - {type: variant, offset: 472, length: 3, content: 訛作堨, WYG: ''}
+  - {type: voice, offset: 472, length: 7, name: note, id: n5}
   - {type: punctuation, offset: 475, content: /, id: KR2k0058_krp_021-bkkpn14}
   - {type: punctuation, offset: 479, content: ), id: KR2k0058_krp_021-bkkpn15}
   - {type: variant, offset: 479, length: 0, content: '', WYG: 訛作堨}
@@ -240,6 +245,7 @@ markers:
   - {type: indent, offset: 626, content: 　, id: KR2k0058_krp_021-bkkind38}
   - {type: punctuation, offset: 628, content: (, id: KR2k0058_krp_021-bkkpn16}
   - {type: variant, offset: 628, length: 0, content: '', WYG: 案近刻}
+  - {type: voice, offset: 628, length: 6, name: note, id: n6}
   - {type: punctuation, offset: 631, content: /, id: KR2k0058_krp_021-bkkpn17}
   - {type: variant, offset: 631, length: 3, content: 案近刻, WYG: ''}
   - {type: punctuation, offset: 634, content: ), id: KR2k0058_krp_021-bkkpn18}
@@ -280,11 +286,13 @@ markers:
   - {type: indent, offset: 729, content: 　, id: KR2k0058_krp_021-bkkind43}
   - {type: punctuation, offset: 738, content: (, id: KR2k0058_krp_021-bkkpn19}
   - {type: variant, offset: 738, length: 0, content: '', WYG: 案近刻}
+  - {type: voice, offset: 738, length: 6, name: note, id: n7}
   - {type: punctuation, offset: 741, content: /, id: KR2k0058_krp_021-bkkpn20}
   - {type: variant, offset: 741, length: 3, content: 案近刻, WYG: ''}
   - {type: punctuation, offset: 744, content: ), id: KR2k0058_krp_021-bkkpn21}
   - {type: punctuation, offset: 748, content: (, id: KR2k0058_krp_021-bkkpn22}
   - {type: variant, offset: 748, length: 0, content: '', WYG: 案近刻脫}
+  - {type: voice, offset: 748, length: 8, name: note, id: n8}
   - {type: punctuation, offset: 752, content: /, id: KR2k0058_krp_021-bkkpn23}
   - {type: variant, offset: 752, length: 4, content: 案近刻脫, WYG: ''}
   - {type: punctuation, offset: 756, content: ), id: KR2k0058_krp_021-bkkpn24}
@@ -313,6 +321,7 @@ markers:
   - {type: variant, offset: 827, length: 1, content: 于, WYG: 於}
   - {type: punctuation, offset: 834, content: (, id: KR2k0058_krp_021-bkkpn25}
   - {type: variant, offset: 834, length: 0, content: '', WYG: 案北}
+  - {type: voice, offset: 834, length: 7, name: note, id: n9}
   - {type: punctuation, offset: 836, content: /, id: KR2k0058_krp_021-bkkpn26}
   - {type: variant, offset: 836, length: 3, content: 案北兆, WYG: ''}
   - {type: punctuation, offset: 838, content: ), id: KR2k0058_krp_021-bkkpn27}
@@ -474,6 +483,7 @@ markers:
   - {type: variant, offset: 1350, length: 1, content: 于, WYG: 於}
   - {type: punctuation, offset: 1352, content: (, id: KR2k0058_krp_021-bkkpn31}
   - {type: variant, offset: 1352, length: 0, content: '', WYG: 案近刻}
+  - {type: voice, offset: 1352, length: 6, name: note, id: n10}
   - {type: punctuation, offset: 1355, content: /, id: KR2k0058_krp_021-bkkpn32}
   - {type: variant, offset: 1355, length: 3, content: 案近刻, WYG: ''}
   - {type: punctuation, offset: 1358, content: ), id: KR2k0058_krp_021-bkkpn33}
@@ -504,6 +514,7 @@ markers:
   - {type: indent, offset: 1422, content: 　, id: KR2k0058_krp_021-bkkind76}
   - {type: punctuation, offset: 1423, content: (, id: KR2k0058_krp_021-bkkpn34}
   - {type: variant, offset: 1423, length: 3, content: 訛作荑, WYG: ''}
+  - {type: voice, offset: 1423, length: 7, name: note, id: n11}
   - {type: punctuation, offset: 1426, content: /, id: KR2k0058_krp_021-bkkpn35}
   - {type: punctuation, offset: 1430, content: ), id: KR2k0058_krp_021-bkkpn36}
   - {type: variant, offset: 1430, length: 0, content: '', WYG: 訛作荑}
@@ -514,6 +525,7 @@ markers:
   - {type: indent, offset: 1445, content: 　, id: KR2k0058_krp_021-bkkind77}
   - {type: punctuation, offset: 1449, content: (, id: KR2k0058_krp_021-bkkpn37}
   - {type: variant, offset: 1449, length: 3, content: 訛作也, WYG: ''}
+  - {type: voice, offset: 1449, length: 7, name: note, id: n12}
   - {type: punctuation, offset: 1452, content: /, id: KR2k0058_krp_021-bkkpn38}
   - {type: punctuation, offset: 1456, content: ), id: KR2k0058_krp_021-bkkpn39}
   - {type: variant, offset: 1456, length: 0, content: '', WYG: 訛作也}
@@ -529,6 +541,7 @@ markers:
   - {type: indent, offset: 1488, content: 　, id: KR2k0058_krp_021-bkkind79}
   - {type: punctuation, offset: 1491, content: (, id: KR2k0058_krp_021-bkkpn40}
   - {type: variant, offset: 1491, length: 0, content: '', WYG: 案近刻}
+  - {type: voice, offset: 1491, length: 6, name: note, id: n13}
   - {type: punctuation, offset: 1494, content: /, id: KR2k0058_krp_021-bkkpn41}
   - {type: variant, offset: 1494, length: 3, content: 案近刻, WYG: ''}
   - {type: punctuation, offset: 1497, content: ), id: KR2k0058_krp_021-bkkpn42}
@@ -549,6 +562,7 @@ markers:
   - {type: line-break, offset: 1537, content: '', id: KR2k0058_SBCK_021-5a09}
   - {type: punctuation, offset: 1546, content: (, id: KR2k0058_krp_021-bkkpn43}
   - {type: variant, offset: 1546, length: 0, content: '', WYG: 案近刻}
+  - {type: voice, offset: 1546, length: 6, name: note, id: n14}
   - {type: punctuation, offset: 1549, content: /, id: KR2k0058_krp_021-bkkpn44}
   - {type: variant, offset: 1549, length: 3, content: 案近刻, WYG: ''}
   - {type: punctuation, offset: 1552, content: ), id: KR2k0058_krp_021-bkkpn45}
@@ -578,6 +592,7 @@ markers:
   - {type: indent, offset: 1612, content: 　, id: KR2k0058_krp_021-bkkind85}
   - {type: punctuation, offset: 1614, content: (, id: KR2k0058_krp_021-bkkpn46}
   - {type: variant, offset: 1614, length: 3, content: 訛作水, WYG: ''}
+  - {type: voice, offset: 1614, length: 7, name: note, id: n15}
   - {type: punctuation, offset: 1617, content: /, id: KR2k0058_krp_021-bkkpn47}
   - {type: punctuation, offset: 1621, content: ), id: KR2k0058_krp_021-bkkpn48}
   - {type: variant, offset: 1621, length: 0, content: '', WYG: 訛作水}
@@ -647,6 +662,7 @@ markers:
   - {type: page-break, offset: 1835, content: '', id: KR2k0058_WYG_021-7a, image: WYG0573/WYG0573-0323c.png}
   - {type: punctuation, offset: 1851, content: (, id: KR2k0058_krp_021-bkkpn49}
   - {type: variant, offset: 1851, length: 0, content: '', WYG: 案近刻}
+  - {type: voice, offset: 1851, length: 6, name: note, id: n16}
   - {type: punctuation, offset: 1854, content: /, id: KR2k0058_krp_021-bkkpn50}
   - {type: variant, offset: 1854, length: 3, content: 案近刻, WYG: ''}
   - {type: punctuation, offset: 1857, content: ), id: KR2k0058_krp_021-bkkpn51}
@@ -667,6 +683,7 @@ markers:
   - {type: indent, offset: 1898, content: 　, id: KR2k0058_krp_021-bkkind99}
   - {type: punctuation, offset: 1907, content: (, id: KR2k0058_krp_021-bkkpn52}
   - {type: variant, offset: 1907, length: 0, content: '', WYG: 案南陽近}
+  - {type: voice, offset: 1907, length: 8, name: note, id: n17}
   - {type: punctuation, offset: 1911, content: /, id: KR2k0058_krp_021-bkkpn53}
   - {type: variant, offset: 1911, length: 4, content: 案南陽近, WYG: ''}
   - {type: punctuation, offset: 1915, content: ), id: KR2k0058_krp_021-bkkpn54}
@@ -685,6 +702,7 @@ markers:
   - {type: line-break, offset: 1942, content: '', id: KR2k0058_SBCK_021-6b02}
   - {type: punctuation, offset: 1942, content: (, id: KR2k0058_krp_021-bkkpn55}
   - {type: variant, offset: 1942, length: 0, content: '', WYG: 案桓近}
+  - {type: voice, offset: 1942, length: 6, name: note, id: n18}
   - {type: punctuation, offset: 1945, content: /, id: KR2k0058_krp_021-bkkpn56}
   - {type: variant, offset: 1945, length: 3, content: 案桓近, WYG: ''}
   - {type: punctuation, offset: 1948, content: ), id: KR2k0058_krp_021-bkkpn57}
@@ -701,6 +719,7 @@ markers:
   - {type: indent, offset: 1985, content: 　, id: KR2k0058_krp_021-bkkind102}
   - {type: punctuation, offset: 1996, content: (, id: KR2k0058_krp_021-bkkpn58}
   - {type: variant, offset: 1996, length: 3, content: 訛作北, WYG: ''}
+  - {type: voice, offset: 1996, length: 7, name: note, id: n19}
   - {type: punctuation, offset: 1999, content: /, id: KR2k0058_krp_021-bkkpn59}
   - {type: punctuation, offset: 2003, content: ), id: KR2k0058_krp_021-bkkpn60}
   - {type: variant, offset: 2003, length: 0, content: '', WYG: 訛作北}
@@ -722,6 +741,7 @@ markers:
   - {type: indent, offset: 2048, content: 　, id: KR2k0058_krp_021-bkkind105}
   - {type: punctuation, offset: 2065, content: (, id: KR2k0058_krp_021-bkkpn61}
   - {type: variant, offset: 2065, length: 0, content: '', WYG: 案層近}
+  - {type: voice, offset: 2065, length: 7, name: note, id: n20}
   - {type: punctuation, offset: 2068, content: /, id: KR2k0058_krp_021-bkkpn62}
   - {type: variant, offset: 2068, length: 3, content: 案層近, WYG: ''}
   - {type: punctuation, offset: 2071, content: ), id: KR2k0058_krp_021-bkkpn63}
@@ -733,6 +753,7 @@ markers:
   - {type: punctuation, offset: 2072, content: ), id: KR2k0058_krp_021-bkkpn65}
   - {type: punctuation, offset: 2077, content: (, id: KR2k0058_krp_021-bkkpn66}
   - {type: variant, offset: 2077, length: 0, content: '', WYG: 案謂近刻訛}
+  - {type: voice, offset: 2077, length: 10, name: note, id: n21}
   - {type: punctuation, offset: 2082, content: /, id: KR2k0058_krp_021-bkkpn67}
   - {type: variant, offset: 2082, length: 5, content: 案謂近刻訛, WYG: ''}
   - {type: punctuation, offset: 2087, content: ), id: KR2k0058_krp_021-bkkpn68}
@@ -762,11 +783,13 @@ markers:
   - {type: indent, offset: 2156, content: 　, id: KR2k0058_krp_021-bkkind109}
   - {type: punctuation, offset: 2158, content: (, id: KR2k0058_krp_021-bkkpn69}
   - {type: variant, offset: 2158, length: 0, content: '', WYG: 案近刻與}
+  - {type: voice, offset: 2158, length: 8, name: note, id: n22}
   - {type: punctuation, offset: 2162, content: /, id: KR2k0058_krp_021-bkkpn70}
   - {type: variant, offset: 2162, length: 4, content: 案近刻與, WYG: ''}
   - {type: punctuation, offset: 2166, content: ), id: KR2k0058_krp_021-bkkpn71}
   - {type: punctuation, offset: 2172, content: (, id: KR2k0058_krp_021-bkkpn72}
   - {type: variant, offset: 2172, length: 7, content: 城西而南逕六字, WYG: ''}
+  - {type: voice, offset: 2172, length: 15, name: note, id: n23}
   - {type: punctuation, offset: 2179, content: /, id: KR2k0058_krp_021-bkkpn73}
   - {type: punctuation, offset: 2187, content: ), id: KR2k0058_krp_021-bkkpn74}
   - {type: 'kr:newline', offset: 2187, content: '
@@ -806,6 +829,7 @@ markers:
   - {type: indent, offset: 2287, content: 　, id: KR2k0058_krp_021-bkkind115}
   - {type: punctuation, offset: 2296, content: (, id: KR2k0058_krp_021-bkkpn75}
   - {type: variant, offset: 2296, length: 0, content: '', WYG: 案原本訛作即襄城之城父}
+  - {type: voice, offset: 2296, length: 75, name: note, id: n24}
   - {type: punctuation, offset: 2307, content: /, id: KR2k0058_krp_021-bkkpn76}
   - {type: variant, offset: 2307, length: 1, content: 案, WYG: 解}
   - {type: variant, offset: 2308, length: 1, content: 原, WYG: 今}
@@ -974,6 +998,7 @@ markers:
   - {type: indent, offset: 2827, content: 　, id: KR2k0058_krp_021-bkkind138}
   - {type: punctuation, offset: 2838, content: (, id: KR2k0058_krp_021-bkkpn84}
   - {type: variant, offset: 2838, length: 3, content: 訛作漢, WYG: ''}
+  - {type: voice, offset: 2838, length: 7, name: note, id: n25}
   - {type: punctuation, offset: 2841, content: /, id: KR2k0058_krp_021-bkkpn85}
   - {type: punctuation, offset: 2845, content: ), id: KR2k0058_krp_021-bkkpn86}
   - {type: variant, offset: 2845, length: 1, content: 于, WYG: 訛作漢於}
@@ -1011,6 +1036,7 @@ markers:
   - {type: indent, offset: 2930, content: 　, id: KR2k0058_krp_021-bkkind143}
   - {type: punctuation, offset: 2937, content: (, id: KR2k0058_krp_021-bkkpn87}
   - {type: variant, offset: 2937, length: 0, content: '', WYG: 案近刻}
+  - {type: voice, offset: 2937, length: 6, name: note, id: n26}
   - {type: punctuation, offset: 2940, content: /, id: KR2k0058_krp_021-bkkpn88}
   - {type: variant, offset: 2940, length: 3, content: 案近刻, WYG: ''}
   - {type: punctuation, offset: 2943, content: ), id: KR2k0058_krp_021-bkkpn89}
@@ -1053,6 +1079,7 @@ markers:
   - {type: indent, offset: 3053, content: 　, id: KR2k0058_krp_021-bkkind149}
   - {type: punctuation, offset: 3071, content: (, id: KR2k0058_krp_021-bkkpn90}
   - {type: variant, offset: 3071, length: 0, content: '', WYG: 案常}
+  - {type: voice, offset: 3071, length: 7, name: note, id: n27}
   - {type: punctuation, offset: 3073, content: /, id: KR2k0058_krp_021-bkkpn91}
   - {type: variant, offset: 3073, length: 3, content: 案常嘗, WYG: ''}
   - {type: punctuation, offset: 3075, content: ), id: KR2k0058_krp_021-bkkpn92}
@@ -1076,6 +1103,7 @@ markers:
   - {type: indent, offset: 3116, content: 　, id: KR2k0058_krp_021-bkkind151}
   - {type: punctuation, offset: 3130, content: (, id: KR2k0058_krp_021-bkkpn96}
   - {type: variant, offset: 3130, length: 0, content: '', WYG: 案近刻}
+  - {type: voice, offset: 3130, length: 6, name: note, id: n28}
   - {type: punctuation, offset: 3133, content: /, id: KR2k0058_krp_021-bkkpn97}
   - {type: variant, offset: 3133, length: 3, content: 案近刻, WYG: ''}
   - {type: punctuation, offset: 3136, content: ), id: KR2k0058_krp_021-bkkpn98}
@@ -1118,6 +1146,7 @@ markers:
   - {type: indent, offset: 3239, content: 　, id: KR2k0058_krp_021-bkkind157}
   - {type: punctuation, offset: 3248, content: (, id: KR2k0058_krp_021-bkkpn99}
   - {type: variant, offset: 3248, length: 0, content: '', WYG: 案近刻}
+  - {type: voice, offset: 3248, length: 6, name: note, id: n29}
   - {type: punctuation, offset: 3251, content: /, id: KR2k0058_krp_021-bkkpn100}
   - {type: variant, offset: 3251, length: 3, content: 案近刻, WYG: ''}
   - {type: punctuation, offset: 3254, content: ), id: KR2k0058_krp_021-bkkpn101}
@@ -1186,6 +1215,7 @@ markers:
   - {type: indent, offset: 3462, content: 　, id: KR2k0058_krp_021-bkkind168}
   - {type: punctuation, offset: 3469, content: (, id: KR2k0058_krp_021-bkkpn102}
   - {type: variant, offset: 3469, length: 2, content: 作矣, WYG: ''}
+  - {type: voice, offset: 3469, length: 5, name: note, id: n30}
   - {type: punctuation, offset: 3471, content: /, id: KR2k0058_krp_021-bkkpn103}
   - {type: punctuation, offset: 3474, content: ), id: KR2k0058_krp_021-bkkpn104}
   - {type: 'kr:newline', offset: 3474, content: '
@@ -1213,6 +1243,7 @@ markers:
   - {type: indent, offset: 3521, content: 　, id: KR2k0058_krp_021-bkkind171}
   - {type: punctuation, offset: 3537, content: (, id: KR2k0058_krp_021-bkkpn105}
   - {type: variant, offset: 3537, length: 3, content: 作口水, WYG: ''}
+  - {type: voice, offset: 3537, length: 7, name: note, id: n31}
   - {type: punctuation, offset: 3540, content: /, id: KR2k0058_krp_021-bkkpn106}
   - {type: punctuation, offset: 3544, content: ), id: KR2k0058_krp_021-bkkpn107}
   - {type: 'kr:newline', offset: 3544, content: '
@@ -1223,6 +1254,7 @@ markers:
   - {type: variant, offset: 3544, length: 0, content: '', WYG: 作口水}
   - {type: punctuation, offset: 3550, content: (, id: KR2k0058_krp_021-bkkpn108}
   - {type: variant, offset: 3550, length: 0, content: '', WYG: 案近刻}
+  - {type: voice, offset: 3550, length: 6, name: note, id: n32}
   - {type: punctuation, offset: 3553, content: /, id: KR2k0058_krp_021-bkkpn109}
   - {type: variant, offset: 3553, length: 3, content: 案近刻, WYG: ''}
   - {type: punctuation, offset: 3556, content: ), id: KR2k0058_krp_021-bkkpn110}
@@ -1247,6 +1279,7 @@ markers:
   - {type: indent, offset: 3607, content: 　, id: KR2k0058_krp_021-bkkind175}
   - {type: punctuation, offset: 3613, content: (, id: KR2k0058_krp_021-bkkpn111}
   - {type: variant, offset: 3613, length: 0, content: '', WYG: 案此下近}
+  - {type: voice, offset: 3613, length: 8, name: note, id: n33}
   - {type: punctuation, offset: 3617, content: /, id: KR2k0058_krp_021-bkkpn112}
   - {type: variant, offset: 3617, length: 4, content: 案此下近, WYG: ''}
   - {type: punctuation, offset: 3621, content: ), id: KR2k0058_krp_021-bkkpn113}
@@ -1266,6 +1299,7 @@ markers:
   - {type: page-break, offset: 3651, content: '', id: KR2k0058_WYG_021-12b, image: WYG0573/WYG0573-0326b.png}
   - {type: punctuation, offset: 3659, content: (, id: KR2k0058_krp_021-bkkpn114}
   - {type: variant, offset: 3659, length: 0, content: '', WYG: 案近刻}
+  - {type: voice, offset: 3659, length: 6, name: note, id: n34}
   - {type: punctuation, offset: 3662, content: /, id: KR2k0058_krp_021-bkkpn115}
   - {type: variant, offset: 3662, length: 3, content: 案近刻, WYG: ''}
   - {type: punctuation, offset: 3665, content: ), id: KR2k0058_krp_021-bkkpn116}
@@ -1299,6 +1333,7 @@ markers:
   - {type: indent, offset: 3754, content: 　, id: KR2k0058_krp_021-bkkind182}
   - {type: punctuation, offset: 3758, content: (, id: KR2k0058_krp_021-bkkpn117}
   - {type: variant, offset: 3758, length: 0, content: '', WYG: 案字近刻訛作城此}
+  - {type: voice, offset: 3758, length: 16, name: note, id: n35}
   - {type: punctuation, offset: 3766, content: /, id: KR2k0058_krp_021-bkkpn118}
   - {type: variant, offset: 3766, length: 8, content: 案字近刻訛作城此, WYG: ''}
   - {type: punctuation, offset: 3774, content: ), id: KR2k0058_krp_021-bkkpn119}
@@ -1313,6 +1348,7 @@ markers:
   - {type: indent, offset: 3782, content: 　, id: KR2k0058_krp_021-bkkind183}
   - {type: punctuation, offset: 3784, content: (, id: KR2k0058_krp_021-bkkpn120}
   - {type: variant, offset: 3784, length: 0, content: '', WYG: 案此語}
+  - {type: voice, offset: 3784, length: 6, name: note, id: n36}
   - {type: punctuation, offset: 3787, content: /, id: KR2k0058_krp_021-bkkpn121}
   - {type: variant, offset: 3787, length: 3, content: 案此語, WYG: ''}
   - {type: punctuation, offset: 3790, content: ), id: KR2k0058_krp_021-bkkpn122}
@@ -1336,6 +1372,7 @@ markers:
   - {type: indent, offset: 3845, content: 　, id: KR2k0058_krp_021-bkkind186}
   - {type: punctuation, offset: 3855, content: (, id: KR2k0058_krp_021-bkkpn123}
   - {type: variant, offset: 3855, length: 0, content: '', WYG: 案近刻}
+  - {type: voice, offset: 3855, length: 6, name: note, id: n37}
   - {type: punctuation, offset: 3858, content: /, id: KR2k0058_krp_021-bkkpn124}
   - {type: variant, offset: 3858, length: 3, content: 案近刻, WYG: ''}
   - {type: punctuation, offset: 3861, content: ), id: KR2k0058_krp_021-bkkpn125}
@@ -1435,6 +1472,7 @@ markers:
   - {type: variant, offset: 4152, length: 1, content: 高, WYG: 髙}
   - {type: punctuation, offset: 4156, content: (, id: KR2k0058_krp_021-bkkpn126}
   - {type: variant, offset: 4156, length: 3, content: 訛作公, WYG: ''}
+  - {type: voice, offset: 4156, length: 7, name: note, id: n38}
   - {type: punctuation, offset: 4159, content: /, id: KR2k0058_krp_021-bkkpn127}
   - {type: punctuation, offset: 4163, content: ), id: KR2k0058_krp_021-bkkpn128}
   - {type: variant, offset: 4163, length: 0, content: '', WYG: 訛作公}
@@ -1465,6 +1503,7 @@ markers:
   - {type: indent, offset: 4251, content: 　, id: KR2k0058_krp_021-bkkind206}
   - {type: punctuation, offset: 4265, content: (, id: KR2k0058_krp_021-bkkpn129}
   - {type: variant, offset: 4265, length: 0, content: '', WYG: 案陂近}
+  - {type: voice, offset: 4265, length: 6, name: note, id: n39}
   - {type: punctuation, offset: 4268, content: /, id: KR2k0058_krp_021-bkkpn130}
   - {type: variant, offset: 4268, length: 3, content: 案陂近, WYG: ''}
   - {type: punctuation, offset: 4271, content: ), id: KR2k0058_krp_021-bkkpn131}
@@ -1507,6 +1546,7 @@ markers:
   - {type: indent, offset: 4374, content: 　, id: KR2k0058_krp_021-bkkind212}
   - {type: punctuation, offset: 4384, content: (, id: KR2k0058_krp_021-bkkpn132}
   - {type: variant, offset: 4384, length: 0, content: '', WYG: 案峴近}
+  - {type: voice, offset: 4384, length: 6, name: note, id: n40}
   - {type: punctuation, offset: 4387, content: /, id: KR2k0058_krp_021-bkkpn133}
   - {type: variant, offset: 4387, length: 3, content: 案峴近, WYG: ''}
   - {type: punctuation, offset: 4390, content: ), id: KR2k0058_krp_021-bkkpn134}
@@ -1566,6 +1606,7 @@ markers:
   - {type: indent, offset: 4536, content: 　, id: KR2k0058_krp_021-bkkind220}
   - {type: punctuation, offset: 4549, content: (, id: KR2k0058_krp_021-bkkpn135}
   - {type: variant, offset: 4549, length: 4, content: 訛作建安, WYG: ''}
+  - {type: voice, offset: 4549, length: 9, name: note, id: n41}
   - {type: punctuation, offset: 4553, content: /, id: KR2k0058_krp_021-bkkpn136}
   - {type: punctuation, offset: 4558, content: ), id: KR2k0058_krp_021-bkkpn137}
   - {type: variant, offset: 4558, length: 0, content: '', WYG: 訛作建安}
@@ -1593,6 +1634,7 @@ markers:
   - {type: page-break, offset: 4620, content: '', id: KR2k0058_WYG_021-15b, image: WYG0573/WYG0573-0327d.png}
   - {type: punctuation, offset: 4637, content: (, id: KR2k0058_krp_021-bkkpn138}
   - {type: variant, offset: 4637, length: 0, content: '', WYG: 案馬近}
+  - {type: voice, offset: 4637, length: 7, name: note, id: n42}
   - {type: punctuation, offset: 4640, content: /, id: KR2k0058_krp_021-bkkpn139}
   - {type: variant, offset: 4640, length: 3, content: 案馬近, WYG: ''}
   - {type: punctuation, offset: 4643, content: ), id: KR2k0058_krp_021-bkkpn140}
@@ -1637,6 +1679,7 @@ markers:
   - {type: indent, offset: 4743, content: 　, id: KR2k0058_krp_021-bkkind229}
   - {type: punctuation, offset: 4748, content: (, id: KR2k0058_krp_021-bkkpn143}
   - {type: variant, offset: 4748, length: 0, content: '', WYG: 案近刻}
+  - {type: voice, offset: 4748, length: 6, name: note, id: n43}
   - {type: punctuation, offset: 4751, content: /, id: KR2k0058_krp_021-bkkpn144}
   - {type: variant, offset: 4751, length: 3, content: 案近刻, WYG: ''}
   - {type: punctuation, offset: 4754, content: ), id: KR2k0058_krp_021-bkkpn145}
@@ -1683,6 +1726,7 @@ markers:
   - {type: indent, offset: 4857, content: 　, id: KR2k0058_krp_021-bkkind235}
   - {type: punctuation, offset: 4874, content: (, id: KR2k0058_krp_021-bkkpn146}
   - {type: variant, offset: 4874, length: 0, content: '', WYG: 案元初}
+  - {type: voice, offset: 4874, length: 9, name: note, id: n44}
   - {type: punctuation, offset: 4877, content: /, id: KR2k0058_krp_021-bkkpn147}
   - {type: variant, offset: 4877, length: 4, content: 案元初元, WYG: ''}
   - {type: punctuation, offset: 4880, content: ), id: KR2k0058_krp_021-bkkpn148}
@@ -1716,6 +1760,7 @@ markers:
   - {type: line-break, offset: 4961, content: '', id: KR2k0058_SBCK_021-14b07}
   - {type: punctuation, offset: 4961, content: (, id: KR2k0058_krp_021-bkkpn152}
   - {type: variant, offset: 4961, length: 0, content: '', WYG: 案近刻脫此二}
+  - {type: voice, offset: 4961, length: 12, name: note, id: n45}
   - {type: punctuation, offset: 4967, content: /, id: KR2k0058_krp_021-bkkpn153}
   - {type: variant, offset: 4967, length: 6, content: 案近刻脫此二, WYG: ''}
   - {type: punctuation, offset: 4973, content: ), id: KR2k0058_krp_021-bkkpn154}
@@ -1727,6 +1772,7 @@ markers:
   - {type: indent, offset: 4987, content: 　, id: KR2k0058_krp_021-bkkind239}
   - {type: punctuation, offset: 5003, content: (, id: KR2k0058_krp_021-bkkpn155}
   - {type: variant, offset: 5003, length: 0, content: '', WYG: 案周近}
+  - {type: voice, offset: 5003, length: 6, name: note, id: n46}
   - {type: punctuation, offset: 5006, content: /, id: KR2k0058_krp_021-bkkpn156}
   - {type: variant, offset: 5006, length: 3, content: 案周近, WYG: ''}
   - {type: punctuation, offset: 5009, content: ), id: KR2k0058_krp_021-bkkpn157}
@@ -1747,6 +1793,7 @@ markers:
   - {type: indent, offset: 5030, content: 　, id: KR2k0058_krp_021-bkkind241}
   - {type: punctuation, offset: 5036, content: (, id: KR2k0058_krp_021-bkkpn158}
   - {type: variant, offset: 5036, length: 3, content: 訛作曄, WYG: ''}
+  - {type: voice, offset: 5036, length: 7, name: note, id: n47}
   - {type: punctuation, offset: 5039, content: /, id: KR2k0058_krp_021-bkkpn159}
   - {type: punctuation, offset: 5043, content: ), id: KR2k0058_krp_021-bkkpn160}
   - {type: variant, offset: 5043, length: 0, content: '', WYG: 訛作曄}
@@ -1762,6 +1809,7 @@ markers:
   - {type: indent, offset: 5073, content: 　, id: KR2k0058_krp_021-bkkind243}
   - {type: punctuation, offset: 5090, content: (, id: KR2k0058_krp_021-bkkpn161}
   - {type: variant, offset: 5090, length: 0, content: '', WYG: 案北近}
+  - {type: voice, offset: 5090, length: 7, name: note, id: n48}
   - {type: punctuation, offset: 5093, content: /, id: KR2k0058_krp_021-bkkpn162}
   - {type: variant, offset: 5093, length: 3, content: 案北近, WYG: ''}
   - {type: punctuation, offset: 5096, content: ), id: KR2k0058_krp_021-bkkpn163}
@@ -1775,6 +1823,7 @@ markers:
   - {type: variant, offset: 5105, length: 1, content: 爲, WYG: 為}
   - {type: punctuation, offset: 5108, content: (, id: KR2k0058_krp_021-bkkpn166}
   - {type: variant, offset: 5108, length: 3, content: 訛作同, WYG: ''}
+  - {type: voice, offset: 5108, length: 7, name: note, id: n49}
   - {type: punctuation, offset: 5111, content: /, id: KR2k0058_krp_021-bkkpn167}
   - {type: punctuation, offset: 5115, content: ), id: KR2k0058_krp_021-bkkpn168}
   - {type: variant, offset: 5115, length: 0, content: '', WYG: 訛作同}
@@ -1805,6 +1854,7 @@ markers:
   - {type: indent, offset: 5199, content: 　, id: KR2k0058_krp_021-bkkind248}
   - {type: punctuation, offset: 5203, content: (, id: KR2k0058_krp_021-bkkpn169}
   - {type: variant, offset: 5203, length: 3, content: 訛作樂, WYG: ''}
+  - {type: voice, offset: 5203, length: 7, name: note, id: n50}
   - {type: punctuation, offset: 5206, content: /, id: KR2k0058_krp_021-bkkpn170}
   - {type: punctuation, offset: 5210, content: ), id: KR2k0058_krp_021-bkkpn171}
   - {type: variant, offset: 5210, length: 0, content: '', WYG: 訛作樂}
@@ -1836,6 +1886,7 @@ markers:
   - {type: variant, offset: 5284, length: 1, content: 于, WYG: 於}
   - {type: punctuation, offset: 5295, content: (, id: KR2k0058_krp_021-bkkpn172}
   - {type: variant, offset: 5295, length: 0, content: '', WYG: 案申近}
+  - {type: voice, offset: 5295, length: 6, name: note, id: n51}
   - {type: punctuation, offset: 5298, content: /, id: KR2k0058_krp_021-bkkpn173}
   - {type: variant, offset: 5298, length: 3, content: 案申近, WYG: ''}
   - {type: punctuation, offset: 5301, content: ), id: KR2k0058_krp_021-bkkpn174}
@@ -1851,6 +1902,7 @@ markers:
   - {type: indent, offset: 5325, content: 　, id: KR2k0058_krp_021-bkkind254}
   - {type: punctuation, offset: 5337, content: (, id: KR2k0058_krp_021-bkkpn175}
   - {type: variant, offset: 5337, length: 3, content: 作元年, WYG: ''}
+  - {type: voice, offset: 5337, length: 7, name: note, id: n52}
   - {type: punctuation, offset: 5340, content: /, id: KR2k0058_krp_021-bkkpn176}
   - {type: punctuation, offset: 5344, content: ), id: KR2k0058_krp_021-bkkpn177}
   - {type: variant, offset: 5344, length: 0, content: '', WYG: 作元年}
@@ -1887,6 +1939,7 @@ markers:
   - {type: variant, offset: 5430, length: 1, content: 于, WYG: 於}
   - {type: punctuation, offset: 5446, content: (, id: KR2k0058_krp_021-bkkpn178}
   - {type: variant, offset: 5446, length: 0, content: '', WYG: 案召}
+  - {type: voice, offset: 5446, length: 6, name: note, id: n53}
   - {type: punctuation, offset: 5448, content: /, id: KR2k0058_krp_021-bkkpn179}
   - {type: variant, offset: 5448, length: 2, content: 案召, WYG: 作}
   - {type: punctuation, offset: 5450, content: ), id: KR2k0058_krp_021-bkkpn180}
@@ -1900,6 +1953,7 @@ markers:
   - {type: punctuation, offset: 5452, content: ), id: KR2k0058_krp_021-bkkpn183}
   - {type: punctuation, offset: 5470, content: (, id: KR2k0058_krp_021-bkkpn184}
   - {type: variant, offset: 5470, length: 0, content: '', WYG: 案}
+  - {type: voice, offset: 5470, length: 6, name: note, id: n54}
   - {type: punctuation, offset: 5471, content: /, id: KR2k0058_krp_021-bkkpn185}
   - {type: variant, offset: 5471, length: 1, content: 案, WYG: 刻脫}
   - {type: punctuation, offset: 5472, content: ), id: KR2k0058_krp_021-bkkpn186}
@@ -1923,6 +1977,7 @@ markers:
   - {type: indent, offset: 5514, content: 　, id: KR2k0058_krp_021-bkkind261}
   - {type: punctuation, offset: 5523, content: (, id: KR2k0058_krp_021-bkkpn190}
   - {type: variant, offset: 5523, length: 0, content: '', WYG: 案近刻}
+  - {type: voice, offset: 5523, length: 6, name: note, id: n55}
   - {type: punctuation, offset: 5526, content: /, id: KR2k0058_krp_021-bkkpn191}
   - {type: variant, offset: 5526, length: 3, content: 案近刻, WYG: ''}
   - {type: punctuation, offset: 5529, content: ), id: KR2k0058_krp_021-bkkpn192}
@@ -1970,6 +2025,7 @@ markers:
   - {type: indent, offset: 5657, content: 　, id: KR2k0058_krp_021-bkkind268}
   - {type: punctuation, offset: 5674, content: (, id: KR2k0058_krp_021-bkkpn193}
   - {type: variant, offset: 5674, length: 0, content: '', WYG: 案近刻}
+  - {type: voice, offset: 5674, length: 9, name: note, id: n56}
   - {type: punctuation, offset: 5677, content: /, id: KR2k0058_krp_021-bkkpn194}
   - {type: variant, offset: 5677, length: 4, content: 案近刻旱, WYG: ''}
   - {type: punctuation, offset: 5680, content: ), id: KR2k0058_krp_021-bkkpn195}
@@ -1983,6 +2039,7 @@ markers:
   - {type: variant, offset: 5683, length: 0, content: '', WYG: 旱}
   - {type: punctuation, offset: 5691, content: (, id: KR2k0058_krp_021-bkkpn199}
   - {type: variant, offset: 5691, length: 0, content: '', WYG: 案近刻脫躬字嘉字}
+  - {type: voice, offset: 5691, length: 16, name: note, id: n57}
   - {type: punctuation, offset: 5699, content: /, id: KR2k0058_krp_021-bkkpn200}
   - {type: variant, offset: 5699, length: 8, content: 案近刻脫躬字嘉字, WYG: ''}
   - {type: punctuation, offset: 5707, content: ), id: KR2k0058_krp_021-bkkpn201}
@@ -1993,11 +2050,13 @@ markers:
   - {type: indent, offset: 5709, content: 　, id: KR2k0058_krp_021-bkkind269}
   - {type: punctuation, offset: 5712, content: (, id: KR2k0058_krp_021-bkkpn202}
   - {type: variant, offset: 5712, length: 0, content: '', WYG: 案薪近}
+  - {type: voice, offset: 5712, length: 6, name: note, id: n58}
   - {type: punctuation, offset: 5715, content: /, id: KR2k0058_krp_021-bkkpn203}
   - {type: variant, offset: 5715, length: 3, content: 案薪近, WYG: ''}
   - {type: punctuation, offset: 5718, content: ), id: KR2k0058_krp_021-bkkpn204}
   - {type: punctuation, offset: 5722, content: (, id: KR2k0058_krp_021-bkkpn205}
   - {type: variant, offset: 5722, length: 0, content: '', WYG: 案近刻}
+  - {type: voice, offset: 5722, length: 6, name: note, id: n59}
   - {type: punctuation, offset: 5725, content: /, id: KR2k0058_krp_021-bkkpn206}
   - {type: variant, offset: 5725, length: 3, content: 案近刻, WYG: ''}
   - {type: punctuation, offset: 5728, content: ), id: KR2k0058_krp_021-bkkpn207}
@@ -2040,6 +2099,7 @@ markers:
   - {type: indent, offset: 5835, content: 　, id: KR2k0058_krp_021-bkkind275}
   - {type: punctuation, offset: 5850, content: (, id: KR2k0058_krp_021-bkkpn208}
   - {type: variant, offset: 5850, length: 3, content: 訛作與, WYG: ''}
+  - {type: voice, offset: 5850, length: 7, name: note, id: n60}
   - {type: punctuation, offset: 5853, content: /, id: KR2k0058_krp_021-bkkpn209}
   - {type: punctuation, offset: 5857, content: ), id: KR2k0058_krp_021-bkkpn210}
   - {type: variant, offset: 5857, length: 0, content: '', WYG: 訛作與}
@@ -2050,6 +2110,7 @@ markers:
   - {type: indent, offset: 5858, content: 　, id: KR2k0058_krp_021-bkkind276}
   - {type: punctuation, offset: 5877, content: (, id: KR2k0058_krp_021-bkkpn211}
   - {type: variant, offset: 5877, length: 0, content: '', WYG: 案}
+  - {type: voice, offset: 5877, length: 15, name: note, id: n61}
   - {type: punctuation, offset: 5878, content: /, id: KR2k0058_krp_021-bkkpn212}
   - {type: variant, offset: 5878, length: 7, content: 案侯銚丹為侯國, WYG: ''}
   - {type: punctuation, offset: 5879, content: ), id: KR2k0058_krp_021-bkkpn213}
@@ -2068,6 +2129,7 @@ markers:
   - {type: indent, offset: 5905, content: 　, id: KR2k0058_krp_021-bkkind277}
   - {type: punctuation, offset: 5907, content: (, id: KR2k0058_krp_021-bkkpn217}
   - {type: variant, offset: 5907, length: 0, content: '', WYG: 案近刻訛作}
+  - {type: voice, offset: 5907, length: 10, name: note, id: n62}
   - {type: punctuation, offset: 5912, content: /, id: KR2k0058_krp_021-bkkpn218}
   - {type: variant, offset: 5912, length: 5, content: 案近刻訛作, WYG: ''}
   - {type: punctuation, offset: 5917, content: ), id: KR2k0058_krp_021-bkkpn219}
@@ -2078,6 +2140,7 @@ markers:
   - {type: indent, offset: 5930, content: 　, id: KR2k0058_krp_021-bkkind278}
   - {type: punctuation, offset: 5946, content: (, id: KR2k0058_krp_021-bkkpn220}
   - {type: variant, offset: 5946, length: 3, content: 訛作銅, WYG: ''}
+  - {type: voice, offset: 5946, length: 7, name: note, id: n63}
   - {type: punctuation, offset: 5949, content: /, id: KR2k0058_krp_021-bkkpn221}
   - {type: punctuation, offset: 5953, content: ), id: KR2k0058_krp_021-bkkpn222}
   - {type: 'kr:newline', offset: 5953, content: '
@@ -2109,11 +2172,13 @@ markers:
   - {type: indent, offset: 6013, content: 　, id: KR2k0058_krp_021-bkkind282}
   - {type: punctuation, offset: 6014, content: (, id: KR2k0058_krp_021-bkkpn223}
   - {type: variant, offset: 6014, length: 4, content: 作清下同, WYG: ''}
+  - {type: voice, offset: 6014, length: 9, name: note, id: n64}
   - {type: punctuation, offset: 6018, content: /, id: KR2k0058_krp_021-bkkpn224}
   - {type: punctuation, offset: 6023, content: ), id: KR2k0058_krp_021-bkkpn225}
   - {type: variant, offset: 6023, length: 0, content: '', WYG: 作清下同}
   - {type: punctuation, offset: 6036, content: (, id: KR2k0058_krp_021-bkkpn226}
   - {type: variant, offset: 6036, length: 0, content: '', WYG: 案}
+  - {type: voice, offset: 6036, length: 6, name: note, id: n65}
   - {type: punctuation, offset: 6037, content: /, id: KR2k0058_krp_021-bkkpn227}
   - {type: variant, offset: 6037, length: 1, content: 案, WYG: 刻訛}
   - {type: punctuation, offset: 6038, content: ), id: KR2k0058_krp_021-bkkpn228}
@@ -2145,6 +2210,7 @@ markers:
   - {type: indent, offset: 6100, content: 　, id: KR2k0058_krp_021-bkkind285}
   - {type: punctuation, offset: 6106, content: (, id: KR2k0058_krp_021-bkkpn232}
   - {type: variant, offset: 6106, length: 3, content: 訛作於, WYG: ''}
+  - {type: voice, offset: 6106, length: 7, name: note, id: n66}
   - {type: punctuation, offset: 6109, content: /, id: KR2k0058_krp_021-bkkpn233}
   - {type: punctuation, offset: 6113, content: ), id: KR2k0058_krp_021-bkkpn234}
   - {type: variant, offset: 6113, length: 0, content: '', WYG: 訛作於}
@@ -2175,6 +2241,7 @@ markers:
   - {type: indent, offset: 6183, content: 　, id: KR2k0058_krp_021-bkkind289}
   - {type: punctuation, offset: 6200, content: (, id: KR2k0058_krp_021-bkkpn235}
   - {type: variant, offset: 6200, length: 0, content: '', WYG: 案近刻}
+  - {type: voice, offset: 6200, length: 6, name: note, id: n67}
   - {type: punctuation, offset: 6203, content: /, id: KR2k0058_krp_021-bkkpn236}
   - {type: variant, offset: 6203, length: 3, content: 案近刻, WYG: ''}
   - {type: punctuation, offset: 6206, content: ), id: KR2k0058_krp_021-bkkpn237}
@@ -2197,6 +2264,7 @@ markers:
   - {type: indent, offset: 6246, content: 　, id: KR2k0058_krp_021-bkkind292}
   - {type: punctuation, offset: 6249, content: (, id: KR2k0058_krp_021-bkkpn238}
   - {type: variant, offset: 6249, length: 0, content: '', WYG: 案於字近刻}
+  - {type: voice, offset: 6249, length: 10, name: note, id: n68}
   - {type: punctuation, offset: 6254, content: /, id: KR2k0058_krp_021-bkkpn239}
   - {type: variant, offset: 6254, length: 5, content: 案于字近刻, WYG: ''}
   - {type: punctuation, offset: 6259, content: ), id: KR2k0058_krp_021-bkkpn240}
@@ -2208,6 +2276,7 @@ markers:
   - {type: variant, offset: 6276, length: 1, content: 于, WYG: 於}
   - {type: punctuation, offset: 6284, content: (, id: KR2k0058_krp_021-bkkpn241}
   - {type: variant, offset: 6284, length: 0, content: '', WYG: 案近刻訛作陂朱}
+  - {type: voice, offset: 6284, length: 21, name: note, id: n69}
   - {type: punctuation, offset: 6291, content: /, id: KR2k0058_krp_021-bkkpn242}
   - {type: variant, offset: 6291, length: 10, content: 案近刻訛作陂朱陂之訛, WYG: ''}
   - {type: punctuation, offset: 6298, content: ), id: KR2k0058_krp_021-bkkpn243}
@@ -2286,4 +2355,4 @@ markers:
 
       ', id: KR2k0058_krp_021-bkkkrnewl358}
   back: []
-hash: sha256:eba8173c80822b92bfd1faa5dbc5ff15a11b7667fb7b2e741b0281fc2cbf7f7a
+hash: sha256:f6f5e7b8d41aef68a52486f1a9ff54189c7d1fc5714d191d294edc7672e684b2
