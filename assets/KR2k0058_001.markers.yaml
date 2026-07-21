@@ -1,7 +1,7 @@
 canonical_identifier: bkk:krp/KR2k0058/bkk/v1/markers/1
 seq: 1
 markers:
-  front:
+  body:
   - {type: variant, offset: 0, length: 2, content: 原序, SBCK: ''}
   - {type: variant, offset: 0, length: 2, content: 原序, WYG: ''}
   - {type: variant, offset: 0, length: 2, content: 原序, krp: ''}
@@ -408,6 +408,5 @@ markers:
   - {type: variant, offset: 483, length: 1, content: 易, krp: 語下言入蔥嶺則上不得攺西流爲西南流耳杜佑通典兩引水經南至積石山石門相連遂掇其語于此又因下文言南入蔥嶺更臆流絶不及河水冒以西南流七字其爲唐時本所無甚下有石門卽接以又南入蔥嶺山又從蔥嶺出而東北正刪去七字明今據通典訂山海經曰河水入渤海又出海外渤海又海水案近刻訛作出西北入禹所導積石山山在隴西郡河關縣西南羌中余考羣書咸言河出崑崙重源潛發淪于蒲昌出于海水故洛書曰河自崑崙出于重野謂此矣逕積石而爲中國河故成公子安大河賦曰覽百川之宏壯莫尚美于黃河潛崑崙之峻極出積石之嵯峨釋氏西域記曰河自蒲昌潛行地下南出積石而經文在此似如不比積石宜在蒲昌海下矣内崑崙之墟在案山海經云海外卽西而北入禹所導積石山水經蓋本其說後記西北河水出東北隅以行其北西南入渤海又出海無倫次道元則以蔥嶺于闐之河入蒲昌海潛行地蔥嶺于闐河則又本之西域傳其書雜襲而成故漫和闐在葉爾羌東南蒲昌海卽羅布淖爾在闢展西中復出爲積石河蔥嶺在今回部葉爾羌西于闐卽今呼鄂敦塔拉朱思本所謂水從地湧出如井其井南積石山在靑海境積石之西五六百里卽星宿海出于積石宜卽指星宿海百餘者也道元言河之所潛水經注卷一}
   - {type: punctuation, offset: 484, content: 。, id: KR2k0058_CHANT_001-bkkpn121}
   - {type: xml-element, offset: 484, content: '', id: KR2k0058_CHANT_001-bkkxmlele4}
-  body: []
   back: []
-hash: sha256:15a25e164b8c1d997e8b3bc482d06928c90b1f5ea622f82c7b964edb84438b6c
+hash: sha256:5eaa2fd1823ea460c86422fc0ee3d94837a734a117a424d9d671a34ce7d6f579

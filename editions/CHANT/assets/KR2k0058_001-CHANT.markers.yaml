@@ -1,7 +1,7 @@
 canonical_identifier: bkk:krp/KR2k0058/CHANT/v1/markers/1
 seq: 1
 markers:
-  front:
+  body:
   - {type: xml-element, offset: 2, content: '', id: KR2k0058_CHANT_001-bkkxmlele1, name: p, role: open}
   - {type: 'tls:seg', offset: 2, content: '', id: KR2k0058_CHANT_001-1a.1}
   - {type: 'tls:seg', offset: 2, content: '', id: KR2k0058_CHANT_001-1a.2}
@@ -221,6 +221,5 @@ markers:
   - {type: 'tls:seg', offset: 478, content: '', id: KR2k0058_CHANT_001-1a.94}
   - {type: punctuation, offset: 484, content: 。, id: KR2k0058_CHANT_001-bkkpn121}
   - {type: xml-element, offset: 484, content: '', id: KR2k0058_CHANT_001-bkkxmlele4, name: p, role: close}
-  body: []
   back: []
-hash: sha256:25c4755e1749527c5d1594d9ffe7e748f71ff7446b68edd82e1911521bf60d8c
+hash: sha256:0af977c99715b45d35a411cf18a34cf2353fef17190acfa4dd99d626527a2710
